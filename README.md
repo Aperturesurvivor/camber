@@ -90,6 +90,9 @@ written before the test was scored.
 
 ## Credits and license
 
+Camber was conceived and directed by Josiah Wilson. It is one of his solution cores: a goal goes in, a separate checker tests every design, and
+only checked designs come out. Claude Code wrote the code and ran the tests under his direction.
+
 "Published section" means Camber's 18-number fit of the published coordinates. For most sections the fit is within 0.2% of the chord.
 
 Published sections come from the [UIUC Airfoil Coordinates Database](https://m-selig.ae.illinois.edu/ads/coord_database.html) (Michael Selig and
