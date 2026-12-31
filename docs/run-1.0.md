@@ -39,3 +39,49 @@ If 1 or 2 fails, the claim fails and is reported as a failure. The test is score
 - We made the goals. They are not requests from real users.
 - Every feasible goal has a known solution. A real request can be impossible, and then the tool returns its closest section.
 - The trained model saw many of the source sections in training. This can only help the model.
+
+## Result (scored once, 2026-12-30)
+
+**The claim passes bars 1 and 2. The last sentence needed a correction.** Raw rows: `benchmark/results/`.
+
+| Method | Solved | Normal air | Hard air | Water | Solved in 5 calls | Mean calls |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| `camber` | 99.3 ± 0.2% | 100.0 ± 0.0% | 99.7 ± 0.5% | 98.1 ± 0.5% | 61.7 ± 0.0% | 82 |
+| `camber_hidden` | 99.2 ± 0.3% | 100.0 ± 0.0% | 99.7 ± 0.5% | 97.8 ± 1.0% | 61.1 ± 0.0% | 86 |
+| `random` | 98.2 ± 0.6% | 100.0 ± 0.0% | 99.4 ± 1.0% | 95.3 ± 1.0% | 15.4 ± 0.4% | 247 |
+| `optimizer` | 93.2 ± 0.8% | 99.7 ± 0.5% | 95.3 ± 0.5% | 84.7 ± 2.5% | 18.2 ± 1.3% | 329 |
+| `model` | 99.8 ± 0.2% | 100.0 ± 0.0% | 99.7 ± 0.5% | 99.7 ± 0.5% | 52.4 ± 1.3% | 105 |
+
+Impossible goals that the tool claims to solve: 0 of 40.
+Answers of the tool that are a published section with no change: 62%.
+
+| One goal at a time | Median | Mean | 95th percentile | Longest |
+| --- | ---: | ---: | ---: | ---: |
+| The tool | 19 ms | 732 ms | 2442 ms | 23.0 s |
+| Trained model | 137 ms | 936 ms | 4842 ms | 12.1 s |
+
+| Bar | Needed | Measured | |
+| --- | ---: | ---: | --- |
+| Solved, mean of 3 seeds | 95.0% | 99.3% (357, 357 and 358 of 360) | Pass |
+| Median time | below 100 ms | 19 ms | Pass |
+
+### Corrected claim
+
+> Give Camber a foil goal, and it returns a section file checked by NeuralFoil. On 360 new goals that have a known
+> solution, it solves 99.3%, with a median time of 19 ms on an Apple M4. It uses a stored airfoil table and an
+> optimizer. In our tests it was faster than our trained model, and the two solved about the same number of goals.
+
+The approved claim said that the tool "solved slightly more goals" than the trained model. That came from an earlier test with a limit
+of 500 calls. Here the model solved 99.8% and the tool 99.3%. The gap is -0.6 points, and a 95% bootstrap interval over goals
+is -1.4 to +0.1, so this test shows no clear difference.
+
+### What must be said with the claim
+
+- **The median hides slow cases.** 66% of the goals took less than 100 ms and 84% less than 1 s. The mean was 0.7 s, the longest 23 s.
+  An impossible goal always uses the whole limit, so it is as slow as the slowest cases.
+- **A second simulation is stricter.** In XFoil 6.99, 90 of 120 passing sections meet every limit, and 118 of 120 are close. Most misses
+  are drag. Hard air is the weakest: 24 of 40.
+- **The starts matter less than the search.** Five random published sections with the same search solve 98.2%. The table
+  makes it quicker (82 calls against 247).
+- 62% of the answers are a published section with no change. The tool names that section.
+- Nothing was built or tested in air or water.

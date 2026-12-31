@@ -106,6 +106,13 @@ def timing(items: list[dict], out: Path) -> None:
         json.dump({"machine": platform.platform(), "load_average_at_end": os.getloadavg(), "rows": rows}, f, indent=1)
 
 
+def read_rows(results: Path) -> list[dict]:
+    """Fresh rows if they exist, else the published ones."""
+    p = results / "rows.jsonl"
+    text = p.read_text(encoding="utf-8") if p.exists() else gzip.decompress((results / "rows.jsonl.gz").read_bytes()).decode()
+    return [json.loads(x) for x in text.splitlines()]
+
+
 def table(rows: list[dict], times: dict | None) -> str:
     out = ["| Method | Solved | Normal air | Hard air | Water | Solved in 5 calls | Mean calls |", "| --- | ---: | ---: | ---: | ---: | ---: | ---: |"]
     for a in dict.fromkeys(r["arm"] for r in rows):
@@ -147,7 +154,7 @@ def main() -> None:
         timing(items, a.results / "times.json")
     else:
         t = a.results / "times.json"
-        print(table([json.loads(x) for x in (a.results / "rows.jsonl").read_text(encoding="utf-8").splitlines()], json.loads(t.read_text()) if t.exists() else None))
+        print(table(read_rows(a.results), json.loads(t.read_text()) if t.exists() else None))
 
 
 if __name__ == "__main__":

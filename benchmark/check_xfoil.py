@@ -13,6 +13,7 @@ from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 import numpy as np
+from score import read_rows
 from xfoil import audit_cst_with_xfoil
 
 from camber.goal import Goal
@@ -32,7 +33,7 @@ def _check(a: tuple[dict, dict]) -> dict:
 
 def main() -> None:
     goals = {g["id"]: g["goal"] for g in json.loads((HERE / "goals-v4.json").read_text(encoding="utf-8"))["goals"]}
-    rows = [json.loads(x) for x in (HERE / "results/rows.jsonl").read_text(encoding="utf-8").splitlines()]
+    rows = read_rows(HERE / "results")
     jobs = []
     for tier in ("normal_air", "hard_air", "water"):
         sub = [r for r in rows if r["arm"] == "camber" and r["seed"] == 0 and r["passed"] and r["split"] == tier]
