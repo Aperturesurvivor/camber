@@ -29,7 +29,7 @@ The first run builds a lookup table on your computer, which takes about a minute
 `camber efoil --print-goal > my-goal.json` gives you a file to change. Then run `camber my-goal.json --out my-foil.dat`.
 
 A goal has 1 to 6 operating points. Each has a speed (or a Reynolds number), a lift coefficient (`cl`, or `cl_min` for "at least") and a drag
-limit (`cd_max`). You can also limit thickness, trailing edge thickness, pitching moment (`cm_min`) and, in water, cavitation.
+limit (`cd_max`). Thickness is a fraction of the chord, 0.12 for 12%. You can also limit thickness, trailing edge thickness, pitching moment (`cm_min`) and, in water, cavitation. Camber refuses a goal with a wrong field name or a value that the checker does not support.
 
 In Python:
 
@@ -75,16 +75,22 @@ the answer. Every method has the same checker, search and limit of checks. Three
 | The tool | 19 ms | 732 ms | 2442 ms | 23.0 s |
 | Trained model | 137 ms | 936 ms | 4842 ms | 12.1 s |
 
-- The median is not the whole story. 84% of the goals took less than a second, and the slowest took 23 seconds.
-- **We trained a neural network for this job first. The lookup table replaced it.** The two solve about the same number of goals, and the table is faster.
+- With its default settings the tool solved 354 of the 360 goals (98.3%). The table above gives the mean of three other search seeds.
+- The median is not the whole story. 84% of the goals took less than a second, and the slowest took 23 seconds. Loading Python adds about 3 seconds
+  to each `camber` command.
+- **We trained a neural network for this job first. The lookup table replaced it.** The network solves about the same number of goals. Its median time is
+  longer, but we did not tune its code for speed.
 - Most of the work is done by the search: it solves 98.2% of the goals from random published sections.
-- In XFoil, a second simulation, 90 of 120 passing sections meet every limit, and 118 of 120 are close. Most misses are a little too much drag.
+- **XFoil, a second simulation, is stricter.** There 283 of 357 passing sections (79%) meet every limit: 93% of the unchanged published sections
+  and 56% of the ones that the search changed. Most misses are too much drag. Check your section in XFoil, most of all if Camber changed it.
 - We made the goals. They are not requests from real users.
 
 Run it: `python benchmark/score.py solve`, then `time`, then `table`. The [run record](docs/run-1.0.md) has the claim and the pass bar, which were
 written before the test was scored.
 
 ## Credits and license
+
+"Published section" means Camber's 18-number fit of the published coordinates. For most sections the fit is within 0.2% of the chord.
 
 Published sections come from the [UIUC Airfoil Coordinates Database](https://m-selig.ae.illinois.edu/ads/coord_database.html) (Michael Selig and
 contributors), through [AeroSandbox](https://github.com/peterdsharpe/AeroSandbox). The checker is

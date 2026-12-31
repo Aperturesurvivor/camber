@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "camber-foil"
-version = "1.0.0"
+version = "1.0.1"
 description = "Airfoil and hydrofoil sections from performance goals, checked in NeuralFoil"
 readme = "README.md"
 license = "Apache-2.0"
