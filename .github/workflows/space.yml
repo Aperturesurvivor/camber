@@ -1,0 +1,21 @@
+name: Upload demo
+# Manual only. Uploads to a PRIVATE Hugging Face Space. Needs the repository secret HF_TOKEN.
+on:
+  workflow_dispatch:
+    inputs:
+      space:
+        required: true
+        default: "Aperturesurvivor/camber"
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install huggingface_hub
+      - run: python demo/upload_space.py --space "$SPACE"
+        env:
+          SPACE: ${{ inputs.space }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
