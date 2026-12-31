@@ -1,8 +1,7 @@
 """Sections proposed by our trained model, Camber 0.2, for the ``model`` arm (kept for the record).
 
-The model and its code are in a private research repository, so this runs there:
-    cd Ogive-model && PYTHONPATH=src .venv/bin/python ../camber/benchmark/model_starts.py ../camber/benchmark
-Its output, model-starts.json.gz, is enough to rerun the arm.
+The model and its code are not public, so this script is only a record. Its output, model-starts.json.gz, is enough
+to rerun the arm. It also holds the model's sampling times, which others cannot check.
 """
 
 import gzip

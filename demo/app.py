@@ -142,8 +142,13 @@ def describe(d: Design, g: Goal) -> str:
         out.append("**Missed limits:** " + ", ".join(k.replace(".", ": ").replace("_", " ") for k, v in c["violations"].items() if v > 0) + ". Loosen one of them and try again.")
     if geo.get("max_thickness"):
         out.append(f"Thickness {100 * geo['max_thickness']:.1f}% of the chord ({1000 * geo['max_thickness'] * g.chord_m:.1f} mm), camber {100 * geo['max_camber']:.1f}%, trailing edge {1000 * geo['te_thickness'] * g.chord_m:.2f} mm.")
+        if geo["te_thickness"] < 0.001:
+            out.append("The trailing edge is sharp. Set a minimum under *Shape limits* if you must build it.")
     out.append("| Point | Reynolds number | Angle | Lift | Drag | Lift / drag | Moment |\n| --- | ---: | ---: | ---: | ---: | ---: | ---: |\n" + "\n".join(
         f"| {p['name']} | {p['re']:,.0f} | {p['alpha']:.1f}° | {p['cl']:.3f} | {p['cd']:.5f} | {p['cl'] / p['cd']:.0f} | {p['cm']:.3f} |" for p in c["points"]))  # fmt: skip
+    if d.passed:
+        rate = "about half of the sections that Camber changed" if d.changed else "93% of the unchanged published sections"
+        out.append(f"Next, check it in XFoil. In our test, {rate} also met every limit there.")
     return "\n\n".join(out)
 
 

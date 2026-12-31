@@ -76,3 +76,62 @@ def test_cli(tmp_path, capsys):
     assert cli.main([str(tmp_path / "missing.json")]) == 2
     f.write_text("{}")
     assert cli.main([str(f)]) == 2
+
+
+def _goal(**change):
+    d = PRESETS["efoil"].to_dict()
+    point = change.pop("point", {})
+    d["points"][0].update(point)
+    d.update(change)
+    return d
+
+
+@pytest.mark.parametrize("bad", [
+    {"thickness_min": 0.25},  # unknown names were once ignored, and the answer was a wrong PASS
+    {"thickness": {"minimum": 0.1}},
+    {"point": {"cdmax": 0.01}},
+    {"chord_m": None, "points": [{"name": "a", "re": 5e6, "cl": 0.8}]},  # cavitation cannot be checked
+    {"medium": "air"},  # cavitation asked for in air
+    {"thickness": {"min": float("nan")}},
+    {"te_thickness_min": float("nan")},
+    {"point": {"cl": float("nan")}},
+    {"point": {"cd_max": float("inf")}},
+    {"ncrit": -5},
+    {"point": {"speed_mps": 0.01}},  # Reynolds number too low
+    {"point": {"speed_mps": 5000}},
+    {"point": {"re": 1e6}},  # does not agree with the speed
+    {"point": {"cl": "0.5"}},
+    {"point": {"name": 3}},
+    {"point": {"cl_min": 0.9, "cl_max": 0.5}},
+    {"thickness": 0.12},
+    {"thickness": {"min": 12}},
+    {"te_thickness_min": 0.06},
+    {"cavitation": True},
+    {"nu_m2_s": 0},
+    {"points": []},
+    {"points": 5},
+    {"points": [5]},
+])  # fmt: skip
+def test_bad_goals_are_refused_with_a_message(bad, tmp_path, capsys):
+    with pytest.raises(ValueError):
+        Goal.from_dict(_goal(**bad))
+    f = tmp_path / "g.json"
+    f.write_text(json.dumps(_goal(**bad)))
+    assert cli.main([str(f)]) == 2 and "cannot read the goal" in capsys.readouterr().err
+
+
+def test_goal_survives_a_round_trip():
+    for g in PRESETS.values():
+        assert Goal.from_json(g.to_json()) == g
+
+
+def test_missing_out_folder_is_found_before_the_search(tmp_path, monkeypatch):
+    monkeypatch.setattr(cli, "design", lambda g: pytest.fail("searched first"))
+    assert cli.main(["efoil", "--out", str(tmp_path / "no" / "a.dat")]) == 2
+
+
+def test_every_benchmark_goal_is_accepted():
+    from pathlib import Path
+
+    for x in json.loads((Path(__file__).parents[1] / "benchmark/goals-v4.json").read_text())["goals"]:
+        assert Goal.from_dict(x["goal"]).to_dict() == json.loads(json.dumps(x["goal"])) | {"points": x["goal"]["points"]}

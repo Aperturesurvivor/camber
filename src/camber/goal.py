@@ -4,7 +4,8 @@ from __future__ import annotations
 
 import json
 import math
-from dataclasses import asdict, dataclass, field
+from dataclasses import asdict, dataclass, field, fields
+from numbers import Real
 
 G_ACCEL = 9.80665
 P_ATM_PA = 101_325.0
@@ -15,8 +16,41 @@ NU_WATER = 1.0e-6
 NCRIT_AIR = 9.0
 NCRIT_WATER = 4.0
 
+# Outside these ranges the checker has no support, so a goal there is refused.
+RE_RANGE = (1.0e4, 1.2e7)
+NCRIT_RANGE = (1.0, 14.0)
+ALPHA_RANGE = (-10.0, 20.0)
+THICKNESS_RANGE = (0.03, 0.30)
+TE_THICKNESS_MAX = 0.05
+
 MEDIA: tuple[str, ...] = ("air", "water")
 OBJECTIVES: tuple[str, ...] = ("min_cd", "max_ld", "max_cl")
+
+
+def _check_numbers(obj, what: str, skip: tuple[str, ...] = ()) -> None:
+    """Every numeric field must be a finite number. NaN would otherwise pass each limit."""
+    for f in fields(obj):
+        v = getattr(obj, f.name)
+        if f.name in skip or v is None:
+            continue
+        if isinstance(v, bool) or not isinstance(v, Real) or not math.isfinite(v):
+            raise ValueError(f"{what}: {f.name} must be a finite number, got {v!r}.")
+
+
+def _from_known(cls, data, what: str):
+    """Build ``cls`` from a dict, and refuse a name that it does not have."""
+    if not isinstance(data, dict):
+        raise ValueError(f"{what} must be an object with named fields, got {data!r}.")
+    names = [f.name for f in fields(cls)]
+    unknown = sorted(set(data) - set(names))
+    if unknown:
+        raise ValueError(f"{what}: unknown field {', '.join(map(repr, unknown))}. Known fields: {', '.join(names)}.")
+    return cls(**data)
+
+
+def _check_range(v: float, lo_hi: tuple[float, float], what: str) -> None:
+    if not lo_hi[0] <= v <= lo_hi[1]:
+        raise ValueError(f"{what} is {v:g}. Camber supports {lo_hi[0]:g} to {lo_hi[1]:g}.")
 
 
 def reynolds_number(speed_mps: float, chord_m: float, nu_m2_s: float) -> float:
@@ -62,6 +96,13 @@ class OperatingPoint:
     objective: str | None = None
 
     def __post_init__(self) -> None:
+        if not isinstance(self.name, str):
+            raise ValueError(f"A point's name must be text, got {self.name!r}.")
+        _check_numbers(self, f"Point {self.name!r}", skip=("name", "objective"))
+        if self.cl_min is not None and self.cl_max is not None and self.cl_min > self.cl_max:
+            raise ValueError(f"Point {self.name!r}: cl_min ({self.cl_min}) is more than cl_max ({self.cl_max}).")
+        if self.alpha is not None:
+            _check_range(self.alpha, ALPHA_RANGE, f"Point {self.name!r}: alpha")
         if self.re is None and self.speed_mps is None:
             raise ValueError(f"OperatingPoint {self.name!r} requires either re or speed_mps.")
         if self.re is not None and self.re <= 0:
@@ -87,6 +128,10 @@ class ThicknessSpec:
     at_x: float | None = None
 
     def __post_init__(self) -> None:
+        _check_numbers(self, "thickness")
+        lo, hi = THICKNESS_RANGE
+        if (self.min is not None and self.min > hi) or (self.max is not None and self.max < lo):
+            raise ValueError(f"Thickness is a fraction of the chord (0.12 for 12%). Camber supports {lo} to {hi}.")
         if self.min is not None and self.max is not None and self.min > self.max:
             raise ValueError(f"ThicknessSpec min ({self.min}) > max ({self.max}).")
         if self.at_x is not None and not (0.02 <= self.at_x <= 0.98):
@@ -104,6 +149,7 @@ class CavitationSpec:
     p_v_pa: float = P_VAPOR_WATER_PA
 
     def __post_init__(self) -> None:
+        _check_numbers(self, "cavitation")
         if self.depth_m < 0:
             raise ValueError(f"CavitationSpec depth_m must be >= 0, got {self.depth_m}.")
         if not (0.0 <= self.margin < 0.9):
@@ -128,6 +174,14 @@ class Goal:
     def __post_init__(self) -> None:
         if self.medium not in MEDIA:
             raise ValueError(f"Unknown medium {self.medium!r}; expected one of {MEDIA}.")
+        _check_numbers(self, "Goal", skip=("medium", "points", "thickness", "cavitation"))
+        if not isinstance(self.thickness, ThicknessSpec) or not isinstance(self.cavitation, (CavitationSpec, type(None))):
+            raise ValueError("Goal: thickness and cavitation must be objects with named fields.")
+        if self.nu_m2_s is not None and self.nu_m2_s <= 0:
+            raise ValueError(f"Goal nu_m2_s must be positive, got {self.nu_m2_s}.")
+        if self.te_thickness_min > TE_THICKNESS_MAX:
+            raise ValueError(f"te_thickness_min is a fraction of the chord. Camber supports up to {TE_THICKNESS_MAX}, got {self.te_thickness_min}.")
+        _check_range(self.effective_ncrit, NCRIT_RANGE, "ncrit")
         if not (1 <= len(self.points) <= 6):
             raise ValueError(f"Goal requires 1 to 6 operating points, got {len(self.points)}.")
         if self.chord_m is not None and self.chord_m <= 0:
@@ -141,6 +195,14 @@ class Goal:
                 raise ValueError(
                     f"Point {pt.name!r} specifies speed_mps without re, so Goal.chord_m is required."
                 )
+            re = self.point_re(pt)
+            _check_range(re, RE_RANGE, f"Point {pt.name!r}: the Reynolds number")
+            if pt.re is not None and pt.speed_mps is not None and self.chord_m is not None:
+                own = reynolds_number(pt.speed_mps, self.chord_m, self.effective_nu)
+                if abs(own - re) > 0.02 * re:
+                    raise ValueError(f"Point {pt.name!r}: re ({re:g}) does not agree with speed_mps and chord_m (they give {own:g}). Give one of them.")
+            if self.cavitation is not None and self.point_sigma(pt) is None:
+                raise ValueError(f"Point {pt.name!r}: the cavitation check needs medium 'water' and speed_mps, or re with chord_m.")
 
     @property
     def effective_ncrit(self) -> float:
@@ -189,32 +251,17 @@ class Goal:
 
     @classmethod
     def from_dict(cls, data: dict) -> Goal:
-        d = dict(data)
-        raw_pts = d.get("points", [])
-        pts = tuple(
-            p if isinstance(p, OperatingPoint) else OperatingPoint(**p)
-            for p in raw_pts
-        )
-        thick = d.get("thickness")
-        if isinstance(thick, dict):
-            thick = ThicknessSpec(**thick)
-        elif thick is None:
-            thick = ThicknessSpec()
-        cav = d.get("cavitation")
-        if isinstance(cav, dict):
-            cav = CavitationSpec(**cav)
-        return cls(
-            medium=str(d.get("medium", "air")),
-            points=pts,
-            chord_m=None if d.get("chord_m") is None else float(d["chord_m"]),
-            cm_min=None if d.get("cm_min") is None else float(d["cm_min"]),
-            thickness=thick,
-            te_thickness_min=float(d.get("te_thickness_min", 0.0)),
-            cavitation=cav,
-            ncrit=None if d.get("ncrit") is None else float(d["ncrit"]),
-            nu_m2_s=None if d.get("nu_m2_s") is None else float(d["nu_m2_s"]),
-            n_options=int(d.get("n_options", 5)),
-        )
+        if not isinstance(data, dict):
+            raise ValueError("A goal must be an object with named fields.")
+        d = {k: v for k, v in data.items() if v is not None or k not in ("thickness", "te_thickness_min", "n_options")}
+        pts = d.get("points", ())
+        if not isinstance(pts, (list, tuple)):
+            raise ValueError("Goal: points must be a list.")
+        d["points"] = tuple(p if isinstance(p, OperatingPoint) else _from_known(OperatingPoint, {"name": f"point {i + 1}", **p} if isinstance(p, dict) else p, f"Point {i + 1}") for i, p in enumerate(pts))
+        for key, kind in (("thickness", ThicknessSpec), ("cavitation", CavitationSpec)):
+            if d.get(key) is not None and not isinstance(d[key], kind):
+                d[key] = _from_known(kind, d[key], key)
+        return _from_known(cls, d, "Goal")
 
     @classmethod
     def from_json(cls, text: str) -> Goal:

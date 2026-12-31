@@ -11,7 +11,7 @@ Written and committed before the test was scored.
 | Limit | 2,180 checker calls per goal, for every method. |
 | Hardware | Apple M4, 16 GB, one process. |
 
-## Claim (approved by Josiah, 2026-12-30)
+## Claim (approved 2026-12-30)
 
 > Give Camber a foil goal, and it returns a section file checked by NeuralFoil. On 360 new goals that have a known
 > solution, it solves at least 95%, with a median time below 0.1 seconds on an Apple M4. It uses a stored airfoil table
@@ -85,3 +85,39 @@ is -1.4 to +0.1, so this test shows no clear difference.
   makes it quicker (82 calls against 247).
 - 62% of the answers are a published section with no change. The tool names that section.
 - Nothing was built or tested in air or water.
+
+## Independent review (2026-12-30)
+
+A reviewer agent that did not build the tool reproduced the goal file, 3,280 result rows and the timing from a clean clone. Its own
+checker, written without Camber's code, found no wrong pass in the tool's answers. It is the same AI model as the builder, so this is
+no substitute for a review by a person. Decision: **pass with a smaller claim**. It found these points, and each one is now corrected here or in the code:
+
+1. **99.3% and 19 ms came from different runs, and this record did not say so.** The 99.3% is the mean of three search seeds. The timing run
+   uses the default seed, as a user does, and there the tool solved **354 of 360 (98.3%)** and the model 360. Both are above the bar of 95%.
+2. **"Faster" is shown for the median only.** For the mean time the difference is 207 ms with a 95% interval of -25 to +420 ms. The model's
+   code was not tuned: it has no key-value cache, and sampling is about 100 ms of its 137 ms. With sampling at zero, its median would be 28 ms.
+3. **A full `camber` command takes about 3 s,** most of it to load Python packages. The 19 ms is after loading.
+4. **Changed sections do worse in XFoil.** All 357 passing sections of seed 0, in the author's 120 and the reviewer's 237
+   (`results/xfoil.json`, `results/xfoil-review.json`):
+
+   | Sections | Checked | Meet every limit | Close |
+   | --- | ---: | ---: | ---: |
+   | All | 357 | 283 (79%) | 346 (97%) |
+   | Published section, no change | 222 | 207 (93%) | 220 |
+   | Changed by the search | 135 | 76 (56%) | 126 |
+   | Normal air | 120 | 114 | 120 |
+   | Hard air | 119 | 85 | 118 |
+   | Water | 118 | 84 | 108 |
+
+   70 miss the drag limit, 12 pitching moment, 9 cavitation and 1 lift. One did not converge.
+5. **Normal air goals are easy.** The table with no search solves 119 of 120 there, 50 of 120 in hard air and 55 of 120 in water.
+6. **Wrong PASS answers for faulty goals.** Unknown field names, `NaN`, and a cavitation check without a speed were ignored without a message.
+   The tool now refuses such goals, with tests. The checker and the search did not change, and a rerun of all 1,120 rows of the tool gave the same rows.
+
+### Claim after the review
+
+> Give Camber a foil goal, and it returns a section file checked by NeuralFoil. On 360 goals that we made, each with a known solution, it
+> solved 98.3% with its default settings and 99.3% on average over three other search seeds. The median time was 19 ms on an Apple M4 after
+> loading, and the slowest goal took 23 s. It uses a stored airfoil table and an optimizer. Its median time was shorter than that of our
+> trained model, which we did not tune for speed. The model solved about the same number of goals. In XFoil, a second simulation, 79% of the
+> passing sections meet every limit.

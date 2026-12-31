@@ -25,6 +25,8 @@ def report(d: Design) -> str:
     out += [f"{p['name'][:11]:12}{p['re']:10.3g}{p['alpha']:8.2f}{p['cl']:8.3f}{p['cd']:9.5f}{p['cm']:8.3f}" for p in d.check["points"]]
     if not d.passed:
         out += ["", "Missed limits: " + ", ".join(k for k, v in d.check["violations"].items() if v > 0)]
+    if g.get("te_thickness", 1) < 0.001:
+        out += ["", "The trailing edge is sharp. Set te_thickness_min (for example 0.004) if you must build it."]
     out += ["", "Checked in simulation only. Test a section before people depend on it."]
     return "\n".join(out)
 
@@ -46,6 +48,9 @@ def main(argv: list[str] | None = None) -> int:
     if a.print_goal:
         print(json.dumps(goal.to_dict(), indent=2))
         return 0
+    if a.out and not a.out.resolve().parent.is_dir():
+        print(f"camber: the folder of {str(a.out)!r} does not exist.", file=sys.stderr)
+        return 2
     if not cache_path().exists():
         print("First run: building the lookup table. This takes about a minute.", file=sys.stderr)
     d = design(goal)
