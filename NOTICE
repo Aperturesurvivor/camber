@@ -1,0 +1,7 @@
+Camber
+Copyright 2026 Josiah Wilson
+
+Camber reads published airfoil sections from the installed AeroSandbox package (Peter Sharpe, MIT License).
+Most of them come from the UIUC Airfoil Coordinates Database (Michael Selig and its contributors,
+https://m-selig.ae.illinois.edu/ads/coord_database.html). This package holds no copy of those files.
+Sections are checked with NeuralFoil (Peter Sharpe, MIT License).

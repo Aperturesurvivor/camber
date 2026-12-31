@@ -1,0 +1,41 @@
+# Camber 1.0 run record
+
+Written and committed before the test was scored.
+
+| Field | Value |
+| --- | --- |
+| User and job | A person who builds a wing, a hydrofoil or a rudder and needs a section for known speeds, lift and drag limits. Today they try sections by hand in XFLR5 or XFoil. |
+| Tool | A stored table of NeuralFoil polars for 2,127 published sections picks 5 starts. The exact checker tests them. If none passes, a local search changes them. No trained network of our own. |
+| Checker | NeuralFoil 0.3.2 "large", AeroSandbox 4.2.9, pinned. |
+| Frozen test | `benchmark/goals-v4.json`, seed 20270115, SHA-256 `2e5d5d25124f06c4fc8ccf0348885cf4107bce8bee8f71b9d39f9d3a8645082c`. 120 normal air, 120 hard air, 120 water, 40 impossible. |
+| Limit | 2,180 checker calls per goal, for every method. |
+| Hardware | Apple M4, 16 GB, one process. |
+
+## Claim (approved by Josiah, 2026-12-30)
+
+> Give Camber a foil goal, and it returns a section file checked by NeuralFoil. On 360 new goals that have a known
+> solution, it solves at least 95%, with a median time below 0.1 seconds on an Apple M4. It uses a stored airfoil table
+> and an optimizer. In our tests, this was faster than our trained model and solved slightly more goals.
+
+## Pass bar
+
+1. The mean over 3 search seeds is at least 95.0% of the 360 feasible goals.
+2. The median time per goal, from goal to section file, is below 100 ms. Loading Python and the table is not included.
+3. The last sentence of the claim is checked here too. If this test does not support a part of it, that part is changed to what
+   was measured, and the change is shown.
+
+If 1 or 2 fails, the claim fails and is reported as a failure. The test is scored once.
+
+## Changes made before the lock
+
+- Earlier test sets took some goals directly from published sections, which the table holds. In this set every known solution
+  is a changed or optimized shape, at least 0.2% of the chord away from every published section.
+- The method `camber_hidden` also hides the source section and everything near it.
+- The search was chosen on 90 practice goals (`benchmark/goals-dev.json`). The first version solved 96.7%, and on the
+  33 goals that needed a long search the chosen version solved 65 of 66 runs against 61.
+
+## Known limits of the test
+
+- We made the goals. They are not requests from real users.
+- Every feasible goal has a known solution. A real request can be impossible, and then the tool returns its closest section.
+- The trained model saw many of the source sections in training. This can only help the model.

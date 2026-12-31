@@ -1,0 +1,7693 @@
+{
+ "version": "goals-dev",
+ "seed": 20270114,
+ "splits": {
+  "normal_air": 30,
+  "hard_air": 30,
+  "water": 30,
+  "impossible": 6
+ },
+ "n_goals": 96,
+ "goals": [
+  {
+   "id": "dev_normal_air_000",
+   "split": "normal_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 23.45,
+      "alpha": null,
+      "cl": 0.895,
+      "cl_tol": 0.032,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01611,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 35.1,
+      "alpha": null,
+      "cl": 0.4,
+      "cl_tol": 0.039,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00796,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 52.68,
+      "alpha": null,
+      "cl": 0.177,
+      "cl_tol": 0.028,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00739,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.208,
+    "cm_min": null,
+    "thickness": {
+     "min": 0.062,
+     "max": 0.081,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.134844,
+    0.127174,
+    0.158906,
+    0.122714,
+    0.113191,
+    0.063667,
+    0.205055,
+    0.084787,
+    -0.075821,
+    -0.120149,
+    0.054869,
+    -0.152745,
+    0.051874,
+    -0.034626,
+    -0.126693,
+    0.038491,
+    0.170396,
+    0.000124
+   ],
+   "source": "nm28",
+   "shape": "bump",
+   "gap_to_published": 0.00507
+  },
+  {
+   "id": "dev_normal_air_001",
+   "split": "normal_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 9.36,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.809,
+      "cl_max": null,
+      "cd_max": 0.01586,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 21.01,
+      "alpha": null,
+      "cl": 0.161,
+      "cl_tol": 0.03,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01007,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 21.29,
+      "alpha": null,
+      "cl": 0.156,
+      "cl_tol": 0.029,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00968,
+      "objective": null
+     },
+     {
+      "name": "v4",
+      "re": null,
+      "speed_mps": 23.5,
+      "alpha": null,
+      "cl": 0.128,
+      "cl_tol": 0.023,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00939,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.273,
+    "cm_min": -0.106,
+    "thickness": {
+     "min": 0.098,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.118053,
+    0.245558,
+    0.146779,
+    0.320389,
+    0.107391,
+    0.284982,
+    0.156504,
+    0.242375,
+    -0.138726,
+    -0.153985,
+    -0.038306,
+    -0.104415,
+    -0.06325,
+    -0.108823,
+    0.075142,
+    0.028758,
+    0.153544,
+    0.0
+   ],
+   "source": "hn411",
+   "shape": "bump",
+   "gap_to_published": 0.00381
+  },
+  {
+   "id": "dev_normal_air_002",
+   "split": "normal_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 15.58,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.649,
+      "cl_max": null,
+      "cd_max": 0.01635,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 24.72,
+      "alpha": null,
+      "cl": 0.258,
+      "cl_tol": 0.044,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00718,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.272,
+    "cm_min": null,
+    "thickness": {
+     "min": 0.071,
+     "max": 0.109,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.154674,
+    0.170613,
+    0.042067,
+    0.227029,
+    0.052335,
+    0.069082,
+    0.303757,
+    0.023435,
+    -0.129208,
+    -0.122499,
+    -0.083843,
+    -0.134256,
+    -0.069874,
+    -0.047801,
+    -0.139255,
+    -0.019891,
+    -0.058885,
+    0.0
+   ],
+   "source": "hn276sa",
+   "shape": "bump",
+   "gap_to_published": 0.00692
+  },
+  {
+   "id": "dev_normal_air_003",
+   "split": "normal_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 14.97,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.762,
+      "cl_max": null,
+      "cd_max": 0.01423,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 19.62,
+      "alpha": null,
+      "cl": 0.444,
+      "cl_tol": 0.026,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01216,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.264,
+    "cm_min": -0.057,
+    "thickness": {
+     "min": 0.089,
+     "max": 0.117,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.14076,
+    0.204821,
+    0.155055,
+    0.216156,
+    0.090338,
+    0.197752,
+    0.124006,
+    0.158764,
+    -0.144652,
+    -0.103922,
+    -0.059545,
+    -0.152431,
+    0.012169,
+    -0.074657,
+    -0.126656,
+    -0.081566,
+    0.095858,
+    0.0
+   ],
+   "source": "r23010",
+   "shape": "bump",
+   "gap_to_published": 0.00292
+  },
+  {
+   "id": "dev_normal_air_004",
+   "split": "normal_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 33.72,
+      "alpha": null,
+      "cl": 1.131,
+      "cl_tol": 0.026,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01812,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 42.11,
+      "alpha": null,
+      "cl": 0.725,
+      "cl_tol": 0.021,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01527,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.141,
+    "cm_min": null,
+    "thickness": {
+     "min": 0.131,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.145183,
+    0.343247,
+    0.20149,
+    0.412751,
+    0.134446,
+    0.334298,
+    0.238662,
+    0.21614,
+    -0.18263,
+    -0.249122,
+    0.073355,
+    -0.247247,
+    0.006031,
+    -0.280229,
+    0.013642,
+    -0.103874,
+    0.470205,
+    0.0
+   ],
+   "source": "usa45",
+   "shape": "bump",
+   "gap_to_published": 0.00892
+  },
+  {
+   "id": "dev_normal_air_005",
+   "split": "normal_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 4.5,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.761,
+      "cl_max": null,
+      "cd_max": 0.02071,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 6.43,
+      "alpha": null,
+      "cl": 0.372,
+      "cl_tol": 0.04,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.0247,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 9.95,
+      "alpha": null,
+      "cl": 0.156,
+      "cl_tol": 0.038,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01596,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.342,
+    "cm_min": -0.186,
+    "thickness": {
+     "min": 0.054,
+     "max": 0.083,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0045,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.070041,
+    0.223171,
+    0.10814,
+    0.246479,
+    0.154023,
+    0.338516,
+    0.130681,
+    0.263339,
+    -0.125314,
+    -0.073693,
+    0.090772,
+    -0.042011,
+    0.187776,
+    0.060291,
+    0.27922,
+    0.161948,
+    0.151739,
+    0.004764
+   ],
+   "source": "mid151a",
+   "shape": "bump",
+   "gap_to_published": 0.00568
+  },
+  {
+   "id": "dev_normal_air_006",
+   "split": "normal_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 40.33,
+      "alpha": null,
+      "cl": 0.574,
+      "cl_tol": 0.046,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01488,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 61.65,
+      "alpha": null,
+      "cl": 0.246,
+      "cl_tol": 0.047,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01453,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.105,
+    "cm_min": -0.064,
+    "thickness": {
+     "min": 0.135,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.232257,
+    0.27749,
+    0.352099,
+    0.298527,
+    0.235706,
+    0.230615,
+    0.13077,
+    0.037507,
+    -0.270471,
+    -0.100423,
+    -0.155845,
+    0.144222,
+    -0.396406,
+    0.26818,
+    -0.362683,
+    -0.08483,
+    0.240341,
+    8.1e-05
+   ],
+   "source": "goe741",
+   "shape": "bump",
+   "gap_to_published": 0.00789
+  },
+  {
+   "id": "dev_normal_air_007",
+   "split": "normal_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 40.34,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.855,
+      "cl_max": null,
+      "cd_max": 0.01376,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 88.79,
+      "alpha": null,
+      "cl": 0.176,
+      "cl_tol": 0.032,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00732,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.112,
+    "cm_min": null,
+    "thickness": {
+     "min": 0.117,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0047,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.148537,
+    0.255807,
+    0.145754,
+    0.255187,
+    0.24495,
+    0.156604,
+    0.276132,
+    0.151465,
+    -0.1333,
+    -0.161186,
+    -0.038977,
+    -0.268509,
+    0.025835,
+    -0.163373,
+    -0.07506,
+    -0.08328,
+    -0.020161,
+    0.005008
+   ],
+   "source": "goe600",
+   "shape": "bump",
+   "gap_to_published": 0.00312
+  },
+  {
+   "id": "dev_normal_air_008",
+   "split": "normal_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 43.42,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.727,
+      "cl_max": null,
+      "cd_max": 0.01157,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 92.18,
+      "alpha": null,
+      "cl": 0.161,
+      "cl_tol": 0.049,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00802,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.121,
+    "cm_min": -0.113,
+    "thickness": {
+     "min": 0.085,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.121953,
+    0.199537,
+    0.238911,
+    0.181656,
+    0.253561,
+    0.15529,
+    0.183837,
+    0.198902,
+    -0.140559,
+    -0.082174,
+    -0.084858,
+    -0.039485,
+    -0.010443,
+    0.035735,
+    0.029757,
+    0.112965,
+    0.114121,
+    6.4e-05
+   ],
+   "source": "hs602",
+   "shape": "bump",
+   "gap_to_published": 0.00534
+  },
+  {
+   "id": "dev_normal_air_009",
+   "split": "normal_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 20.33,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.875,
+      "cl_max": null,
+      "cd_max": 0.01748,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 28.65,
+      "alpha": null,
+      "cl": 0.44,
+      "cl_tol": 0.028,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01233,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 31.87,
+      "alpha": null,
+      "cl": 0.356,
+      "cl_tol": 0.025,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.0134,
+      "objective": null
+     },
+     {
+      "name": "v4",
+      "re": null,
+      "speed_mps": 35.1,
+      "alpha": null,
+      "cl": 0.293,
+      "cl_tol": 0.027,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01298,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.253,
+    "cm_min": -0.176,
+    "thickness": {
+     "min": 0.181,
+     "max": 0.214,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.222434,
+    0.31593,
+    0.395602,
+    0.336927,
+    0.321927,
+    0.311278,
+    0.337151,
+    0.423236,
+    -0.186169,
+    -0.34351,
+    0.021882,
+    -0.484704,
+    0.358409,
+    -0.220188,
+    0.074101,
+    0.225241,
+    0.353188,
+    0.0
+   ],
+   "source": "e748",
+   "shape": "bump",
+   "gap_to_published": 0.0025
+  },
+  {
+   "id": "dev_normal_air_010",
+   "split": "normal_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 29.09,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.591,
+      "cl_max": null,
+      "cd_max": 0.01119,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 50.02,
+      "alpha": null,
+      "cl": 0.2,
+      "cl_tol": 0.027,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.0064,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 60.03,
+      "alpha": null,
+      "cl": 0.139,
+      "cl_tol": 0.032,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.0078,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.144,
+    "cm_min": null,
+    "thickness": {
+     "min": 0.076,
+     "max": 0.097,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.11163,
+    0.149634,
+    0.102772,
+    0.242006,
+    0.103504,
+    0.098485,
+    0.260137,
+    0.083213,
+    -0.046149,
+    -0.146364,
+    0.01845,
+    -0.178958,
+    0.013493,
+    -0.078259,
+    -0.085932,
+    -0.028009,
+    0.120139,
+    0.0
+   ],
+   "source": "jx-gs-15",
+   "shape": "bump",
+   "gap_to_published": 0.00465
+  },
+  {
+   "id": "dev_normal_air_011",
+   "split": "normal_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 12.91,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.747,
+      "cl_max": null,
+      "cd_max": 0.02623,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 22.21,
+      "alpha": null,
+      "cl": 0.252,
+      "cl_tol": 0.033,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01003,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.255,
+    "cm_min": -0.054,
+    "thickness": {
+     "min": 0.077,
+     "max": 0.107,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.123336,
+    0.105422,
+    0.148173,
+    0.106301,
+    0.183204,
+    0.13964,
+    0.050079,
+    0.131759,
+    -0.16811,
+    -0.123735,
+    -0.067534,
+    -0.148542,
+    -0.076926,
+    -0.077536,
+    -0.184542,
+    -0.099035,
+    0.061007,
+    0.0
+   ],
+   "source": "sd8020",
+   "shape": "bump",
+   "gap_to_published": 0.00648
+  },
+  {
+   "id": "dev_normal_air_012",
+   "split": "normal_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 11.41,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.912,
+      "cl_max": null,
+      "cd_max": 0.01949,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 26.17,
+      "alpha": null,
+      "cl": 0.174,
+      "cl_tol": 0.037,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01341,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.199,
+    "cm_min": null,
+    "thickness": {
+     "min": 0.146,
+     "max": 0.176,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.234018,
+    0.226935,
+    0.255079,
+    0.317802,
+    0.287183,
+    0.358927,
+    0.335086,
+    0.398568,
+    -0.175737,
+    -0.196,
+    -0.066456,
+    -0.246063,
+    -0.067385,
+    -0.029939,
+    -0.057308,
+    0.136571,
+    0.08044,
+    0.00067
+   ],
+   "source": "fx83w160",
+   "shape": "bump",
+   "gap_to_published": 0.00361
+  },
+  {
+   "id": "dev_normal_air_013",
+   "split": "normal_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 12.44,
+      "alpha": null,
+      "cl": 1.015,
+      "cl_tol": 0.041,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.02793,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 26.55,
+      "alpha": null,
+      "cl": 0.223,
+      "cl_tol": 0.029,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00818,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 30.44,
+      "alpha": null,
+      "cl": 0.169,
+      "cl_tol": 0.038,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00805,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.313,
+    "cm_min": -0.037,
+    "thickness": {
+     "min": 0.07,
+     "max": 0.108,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.110639,
+    0.122351,
+    0.088582,
+    0.140378,
+    0.161303,
+    0.144072,
+    0.208858,
+    -0.012805,
+    -0.114527,
+    -0.113564,
+    -0.07592,
+    -0.088796,
+    -0.160959,
+    -0.072407,
+    -0.063127,
+    -0.042059,
+    0.190576,
+    0.002805
+   ],
+   "source": "ssca09",
+   "shape": "bump",
+   "gap_to_published": 0.00594
+  },
+  {
+   "id": "dev_normal_air_014",
+   "split": "normal_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 47.24,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.685,
+      "cl_max": null,
+      "cd_max": 0.01689,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 65.68,
+      "alpha": null,
+      "cl": 0.355,
+      "cl_tol": 0.041,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01405,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 85.66,
+      "alpha": null,
+      "cl": 0.208,
+      "cl_tol": 0.039,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01277,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.113,
+    "cm_min": -0.021,
+    "thickness": {
+     "min": 0.111,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.198325,
+    0.324087,
+    0.143705,
+    0.288941,
+    0.055725,
+    0.115481,
+    0.183456,
+    0.072374,
+    -0.051952,
+    -0.07163,
+    -0.114762,
+    -0.086002,
+    -0.194308,
+    -0.030126,
+    -0.303766,
+    -0.102427,
+    -0.142888,
+    0.0
+   ],
+   "source": "e331",
+   "shape": "bump",
+   "gap_to_published": 0.00729
+  },
+  {
+   "id": "dev_normal_air_015",
+   "split": "normal_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 7.3,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.891,
+      "cl_max": null,
+      "cd_max": 0.01655,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 10.11,
+      "alpha": null,
+      "cl": 0.465,
+      "cl_tol": 0.037,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01488,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 16.03,
+      "alpha": null,
+      "cl": 0.185,
+      "cl_tol": 0.029,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01117,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.328,
+    "cm_min": -0.105,
+    "thickness": {
+     "min": 0.091,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.067414,
+    0.022226,
+    0.412936,
+    0.033517,
+    0.398093,
+    0.211609,
+    0.136986,
+    0.145967,
+    -0.190984,
+    -0.283051,
+    0.153406,
+    -0.241685,
+    0.115979,
+    -0.105458,
+    0.041108,
+    -0.014065,
+    0.633411,
+    0.0
+   ],
+   "source": "s3024",
+   "shape": "bump",
+   "gap_to_published": 0.00566
+  },
+  {
+   "id": "dev_normal_air_016",
+   "split": "normal_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 9.88,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.923,
+      "cl_max": null,
+      "cd_max": 0.01609,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 12.41,
+      "alpha": null,
+      "cl": 0.585,
+      "cl_tol": 0.045,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01439,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 20.95,
+      "alpha": null,
+      "cl": 0.205,
+      "cl_tol": 0.033,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01417,
+      "objective": null
+     },
+     {
+      "name": "v4",
+      "re": null,
+      "speed_mps": 22.92,
+      "alpha": null,
+      "cl": 0.171,
+      "cl_tol": 0.039,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01508,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.253,
+    "cm_min": -0.16,
+    "thickness": {
+     "min": 0.045,
+     "max": 0.081,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0043,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.098538,
+    0.099006,
+    0.240101,
+    0.116421,
+    0.248455,
+    0.157606,
+    0.192572,
+    0.165557,
+    -0.174868,
+    -0.039902,
+    0.048231,
+    0.056976,
+    0.097345,
+    0.053995,
+    0.207903,
+    0.072718,
+    0.322812,
+    0.004599
+   ],
+   "source": "mid53q",
+   "shape": "bump",
+   "gap_to_published": 0.00475
+  },
+  {
+   "id": "dev_normal_air_017",
+   "split": "normal_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 5.47,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 1.128,
+      "cl_max": null,
+      "cd_max": 0.05788,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 9.74,
+      "alpha": null,
+      "cl": 0.355,
+      "cl_tol": 0.031,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.02138,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 10.73,
+      "alpha": null,
+      "cl": 0.293,
+      "cl_tol": 0.023,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.02239,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.31,
+    "cm_min": -0.041,
+    "thickness": {
+     "min": 0.137,
+     "max": 0.173,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.280869,
+    0.502302,
+    -0.02905,
+    0.598079,
+    0.051729,
+    0.360066,
+    0.155862,
+    0.10663,
+    -0.052146,
+    0.182268,
+    -0.468336,
+    0.183941,
+    -0.39284,
+    -0.008674,
+    -0.270659,
+    0.035426,
+    -0.761843,
+    7.1e-05
+   ],
+   "source": "naca747a415",
+   "shape": "bump",
+   "gap_to_published": 0.00485
+  },
+  {
+   "id": "dev_normal_air_018",
+   "split": "normal_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 31.31,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.68,
+      "cl_max": null,
+      "cd_max": 0.01183,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 57.77,
+      "alpha": null,
+      "cl": 0.2,
+      "cl_tol": 0.033,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00994,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 77.19,
+      "alpha": null,
+      "cl": 0.112,
+      "cl_tol": 0.029,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01053,
+      "objective": null
+     },
+     {
+      "name": "v4",
+      "re": null,
+      "speed_mps": 77.85,
+      "alpha": null,
+      "cl": 0.11,
+      "cl_tol": 0.028,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00987,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.102,
+    "cm_min": -0.078,
+    "thickness": {
+     "min": 0.081,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.167755,
+    0.160296,
+    0.222315,
+    0.147539,
+    0.194746,
+    0.301508,
+    -0.03563,
+    0.266453,
+    -0.105122,
+    -0.143641,
+    0.034783,
+    -0.16098,
+    -0.004701,
+    -0.052548,
+    -0.000552,
+    0.053388,
+    0.205496,
+    0.0
+   ],
+   "source": "hn203",
+   "shape": "bump",
+   "gap_to_published": 0.0049
+  },
+  {
+   "id": "dev_normal_air_019",
+   "split": "normal_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 20.22,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.851,
+      "cl_max": null,
+      "cd_max": 0.01436,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 26.87,
+      "alpha": null,
+      "cl": 0.482,
+      "cl_tol": 0.046,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00839,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 42.83,
+      "alpha": null,
+      "cl": 0.19,
+      "cl_tol": 0.037,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00832,
+      "objective": null
+     },
+     {
+      "name": "v4",
+      "re": null,
+      "speed_mps": 52.01,
+      "alpha": null,
+      "cl": 0.129,
+      "cl_tol": 0.023,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00763,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.263,
+    "cm_min": -0.095,
+    "thickness": {
+     "min": 0.085,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.143323,
+    0.23123,
+    0.108937,
+    0.296224,
+    0.067116,
+    0.244514,
+    0.152901,
+    0.236037,
+    -0.161535,
+    -0.145659,
+    -0.024565,
+    -0.097382,
+    -0.019313,
+    -0.032579,
+    -0.030428,
+    0.063613,
+    0.074669,
+    0.0
+   ],
+   "source": "hn188",
+   "shape": "bump",
+   "gap_to_published": 0.00643
+  },
+  {
+   "id": "dev_normal_air_020",
+   "split": "normal_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 26.99,
+      "alpha": null,
+      "cl": 0.59,
+      "cl_tol": 0.027,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00981,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 57.57,
+      "alpha": null,
+      "cl": 0.13,
+      "cl_tol": 0.05,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00759,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 61.09,
+      "alpha": null,
+      "cl": 0.115,
+      "cl_tol": 0.02,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00775,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.162,
+    "cm_min": -0.097,
+    "thickness": {
+     "min": 0.078,
+     "max": 0.116,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.115341,
+    0.202324,
+    0.11185,
+    0.266292,
+    0.091716,
+    0.253753,
+    0.145808,
+    0.225484,
+    -0.080344,
+    -0.195093,
+    0.060935,
+    -0.225702,
+    0.070384,
+    -0.04597,
+    -0.028689,
+    0.061331,
+    0.153268,
+    0.0
+   ],
+   "source": "hn969",
+   "shape": "bump",
+   "gap_to_published": 0.00458
+  },
+  {
+   "id": "dev_normal_air_021",
+   "split": "normal_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 29.9,
+      "alpha": null,
+      "cl": 0.617,
+      "cl_tol": 0.024,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01175,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 50.27,
+      "alpha": null,
+      "cl": 0.218,
+      "cl_tol": 0.022,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01032,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 70.92,
+      "alpha": null,
+      "cl": 0.11,
+      "cl_tol": 0.036,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00736,
+      "objective": null
+     },
+     {
+      "name": "v4",
+      "re": null,
+      "speed_mps": 72.06,
+      "alpha": null,
+      "cl": 0.106,
+      "cl_tol": 0.024,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00784,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.104,
+    "cm_min": -0.075,
+    "thickness": {
+     "min": 0.066,
+     "max": 0.102,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.122858,
+    0.159543,
+    0.107451,
+    0.221831,
+    0.027014,
+    0.231282,
+    0.173193,
+    0.080835,
+    -0.096226,
+    -0.130446,
+    0.023742,
+    -0.204124,
+    0.079885,
+    -0.175395,
+    0.035976,
+    -0.139561,
+    0.077279,
+    0.0
+   ],
+   "source": "rk40",
+   "shape": "bump",
+   "gap_to_published": 0.0042
+  },
+  {
+   "id": "dev_normal_air_022",
+   "split": "normal_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 7.48,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 1.011,
+      "cl_max": null,
+      "cd_max": 0.02975,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 11.73,
+      "alpha": null,
+      "cl": 0.41,
+      "cl_tol": 0.039,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01083,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.245,
+    "cm_min": -0.089,
+    "thickness": {
+     "min": 0.08,
+     "max": 0.104,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.275767,
+    0.458003,
+    -0.015694,
+    0.34222,
+    0.040889,
+    0.293205,
+    0.141925,
+    0.199598,
+    -0.037467,
+    0.254679,
+    -0.340027,
+    0.249928,
+    -0.301574,
+    0.06013,
+    -0.04123,
+    -0.017276,
+    -0.747781,
+    2.5e-05
+   ],
+   "source": "rhodesg30",
+   "shape": "bump",
+   "gap_to_published": 0.00619
+  },
+  {
+   "id": "dev_normal_air_023",
+   "split": "normal_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 25.53,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.584,
+      "cl_max": null,
+      "cd_max": 0.01423,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 32.82,
+      "alpha": null,
+      "cl": 0.353,
+      "cl_tol": 0.023,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01204,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 36.09,
+      "alpha": null,
+      "cl": 0.292,
+      "cl_tol": 0.028,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01228,
+      "objective": null
+     },
+     {
+      "name": "v4",
+      "re": null,
+      "speed_mps": 52.68,
+      "alpha": null,
+      "cl": 0.137,
+      "cl_tol": 0.036,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00941,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.185,
+    "cm_min": null,
+    "thickness": {
+     "min": 0.147,
+     "max": 0.168,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.130982,
+    0.140545,
+    0.260793,
+    0.127414,
+    0.354203,
+    0.227136,
+    0.006124,
+    0.093314,
+    -0.17169,
+    -0.330883,
+    -0.047301,
+    -0.343168,
+    -0.099234,
+    -0.248528,
+    -0.056419,
+    -0.083937,
+    0.272952,
+    0.0
+   ],
+   "source": "e520",
+   "shape": "bump",
+   "gap_to_published": 0.00673
+  },
+  {
+   "id": "dev_normal_air_024",
+   "split": "normal_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 12.65,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.968,
+      "cl_max": null,
+      "cd_max": 0.01873,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 17.78,
+      "alpha": null,
+      "cl": 0.49,
+      "cl_tol": 0.04,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01605,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 25.92,
+      "alpha": null,
+      "cl": 0.231,
+      "cl_tol": 0.032,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01298,
+      "objective": null
+     },
+     {
+      "name": "v4",
+      "re": null,
+      "speed_mps": 26.42,
+      "alpha": null,
+      "cl": 0.222,
+      "cl_tol": 0.026,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01351,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.233,
+    "cm_min": -0.002,
+    "thickness": {
+     "min": 0.134,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0017,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.182363,
+    0.266637,
+    0.173772,
+    0.358206,
+    0.17528,
+    0.203431,
+    -0.077952,
+    -0.039526,
+    -0.162831,
+    -0.144827,
+    -0.117031,
+    -0.163397,
+    -0.141298,
+    -0.135575,
+    -0.139411,
+    -0.156816,
+    0.057142,
+    0.001858
+   ],
+   "source": "hg43",
+   "shape": "bump",
+   "gap_to_published": 0.00602
+  },
+  {
+   "id": "dev_normal_air_025",
+   "split": "normal_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 7.34,
+      "alpha": null,
+      "cl": 0.624,
+      "cl_tol": 0.042,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01566,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 8.9,
+      "alpha": null,
+      "cl": 0.424,
+      "cl_tol": 0.045,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01194,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 14.73,
+      "alpha": null,
+      "cl": 0.155,
+      "cl_tol": 0.034,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01006,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.339,
+    "cm_min": -0.065,
+    "thickness": {
+     "min": 0.081,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0017,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.157457,
+    0.14003,
+    0.207299,
+    0.21548,
+    0.044501,
+    0.312119,
+    -0.017279,
+    0.202021,
+    -0.109335,
+    -0.164434,
+    0.021423,
+    -0.134107,
+    0.072177,
+    -0.068409,
+    0.021659,
+    -0.05419,
+    0.256191,
+    0.001891
+   ],
+   "source": "ag34",
+   "shape": "bump",
+   "gap_to_published": 0.00539
+  },
+  {
+   "id": "dev_normal_air_026",
+   "split": "normal_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 11.31,
+      "alpha": null,
+      "cl": 0.618,
+      "cl_tol": 0.028,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.0205,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 21.21,
+      "alpha": null,
+      "cl": 0.175,
+      "cl_tol": 0.047,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01425,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 21.4,
+      "alpha": null,
+      "cl": 0.172,
+      "cl_tol": 0.045,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01321,
+      "objective": null
+     },
+     {
+      "name": "v4",
+      "re": null,
+      "speed_mps": 28.1,
+      "alpha": null,
+      "cl": 0.1,
+      "cl_tol": 0.03,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01157,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.152,
+    "cm_min": -0.022,
+    "thickness": {
+     "min": 0.118,
+     "max": 0.141,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.172294,
+    0.151298,
+    0.240053,
+    0.142454,
+    0.126555,
+    0.208977,
+    -0.063912,
+    0.119579,
+    -0.1808,
+    -0.258198,
+    -0.048525,
+    -0.251379,
+    -0.0083,
+    -0.268625,
+    0.048608,
+    -0.186033,
+    0.147007,
+    0.0
+   ],
+   "source": "mh106",
+   "shape": "bump",
+   "gap_to_published": 0.00579
+  },
+  {
+   "id": "dev_normal_air_027",
+   "split": "normal_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 28.87,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.559,
+      "cl_max": null,
+      "cd_max": 0.01772,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 46.87,
+      "alpha": null,
+      "cl": 0.212,
+      "cl_tol": 0.044,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01285,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.135,
+    "cm_min": -0.133,
+    "thickness": {
+     "min": 0.153,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.265242,
+    0.206713,
+    0.405982,
+    0.215785,
+    0.304779,
+    0.260803,
+    0.23788,
+    0.250004,
+    -0.291214,
+    -0.21892,
+    -0.063256,
+    -0.086286,
+    0.012047,
+    -0.023094,
+    0.178602,
+    0.027882,
+    0.424227,
+    0.007927
+   ],
+   "source": "ms535-1",
+   "shape": "bump",
+   "gap_to_published": 0.00399
+  },
+  {
+   "id": "dev_normal_air_028",
+   "split": "normal_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 8.14,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.555,
+      "cl_max": null,
+      "cd_max": 0.01938,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 11.88,
+      "alpha": null,
+      "cl": 0.261,
+      "cl_tol": 0.041,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01522,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 12.95,
+      "alpha": null,
+      "cl": 0.219,
+      "cl_tol": 0.029,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01658,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.257,
+    "cm_min": null,
+    "thickness": {
+     "min": 0.092,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.138302,
+    0.200223,
+    0.132447,
+    0.103437,
+    0.117925,
+    0.109571,
+    -0.013001,
+    0.07134,
+    -0.092245,
+    -0.167369,
+    -0.019835,
+    -0.181424,
+    -0.034368,
+    -0.04026,
+    -0.095278,
+    0.10836,
+    0.098221,
+    0.022523
+   ],
+   "source": "mh112",
+   "shape": "bump",
+   "gap_to_published": 0.00634
+  },
+  {
+   "id": "dev_normal_air_029",
+   "split": "normal_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 13.96,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 1.116,
+      "cl_max": null,
+      "cd_max": 0.04177,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 21.5,
+      "alpha": null,
+      "cl": 0.471,
+      "cl_tol": 0.025,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01029,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 23.45,
+      "alpha": null,
+      "cl": 0.396,
+      "cl_tol": 0.043,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01076,
+      "objective": null
+     },
+     {
+      "name": "v4",
+      "re": null,
+      "speed_mps": 32.4,
+      "alpha": null,
+      "cl": 0.207,
+      "cl_tol": 0.045,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00998,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.162,
+    "cm_min": -0.081,
+    "thickness": {
+     "min": 0.1,
+     "max": 0.121,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.121052,
+    0.220897,
+    0.1701,
+    0.270656,
+    0.119689,
+    0.224701,
+    0.168318,
+    0.215381,
+    -0.122332,
+    -0.14857,
+    -0.02138,
+    -0.146082,
+    -0.034161,
+    -0.04067,
+    -0.041445,
+    0.041429,
+    0.11373,
+    0.0
+   ],
+   "source": "hn309",
+   "shape": "bump",
+   "gap_to_published": 0.00277
+  },
+  {
+   "id": "dev_hard_air_000",
+   "split": "hard_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 12.04,
+      "alpha": null,
+      "cl": 0.796,
+      "cl_tol": 0.04,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01252,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 16.98,
+      "alpha": null,
+      "cl": 0.401,
+      "cl_tol": 0.033,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00918,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 30.24,
+      "alpha": null,
+      "cl": 0.126,
+      "cl_tol": 0.032,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00856,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.216,
+    "cm_min": -0.112,
+    "thickness": {
+     "min": 0.117,
+     "max": 0.128,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.094626,
+    0.222548,
+    0.257701,
+    0.200422,
+    0.329361,
+    0.151645,
+    0.315057,
+    0.300206,
+    -0.158158,
+    -0.17398,
+    -0.014434,
+    -0.120894,
+    0.032868,
+    -0.175122,
+    0.133438,
+    -0.085312,
+    0.268353,
+    0.003117
+   ],
+   "source": "goe412",
+   "shape": "search",
+   "gap_to_published": 0.00553
+  },
+  {
+   "id": "dev_hard_air_001",
+   "split": "hard_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 25.0,
+      "alpha": null,
+      "cl": 1.056,
+      "cl_tol": 0.048,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01264,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 39.11,
+      "alpha": null,
+      "cl": 0.431,
+      "cl_tol": 0.034,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01015,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.16,
+    "cm_min": -0.129,
+    "thickness": {
+     "min": 0.16,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.238425,
+    0.388886,
+    0.322707,
+    0.296297,
+    0.447716,
+    0.303663,
+    0.292769,
+    0.316065,
+    -0.108526,
+    -0.088736,
+    -0.154005,
+    0.008044,
+    -0.116836,
+    -0.05383,
+    0.041833,
+    0.040603,
+    0.060447,
+    0.005965
+   ],
+   "source": "goe288",
+   "shape": "search",
+   "gap_to_published": 0.00797
+  },
+  {
+   "id": "dev_hard_air_002",
+   "split": "hard_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 22.45,
+      "alpha": null,
+      "cl": 0.978,
+      "cl_tol": 0.03,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01544,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 44.76,
+      "alpha": null,
+      "cl": 0.246,
+      "cl_tol": 0.032,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00547,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 52.66,
+      "alpha": null,
+      "cl": 0.178,
+      "cl_tol": 0.028,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00546,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.158,
+    "cm_min": -0.048,
+    "thickness": {
+     "min": 0.058,
+     "max": 0.067,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.102604,
+    0.08734,
+    0.195461,
+    0.013558,
+    0.2417,
+    -0.00553,
+    0.158572,
+    0.058293,
+    -0.117869,
+    -0.102127,
+    0.019402,
+    -0.023312,
+    0.03666,
+    -0.048261,
+    0.070708,
+    -0.004131,
+    0.299021,
+    0.00073
+   ],
+   "source": "Zone-40",
+   "shape": "search",
+   "gap_to_published": 0.00318
+  },
+  {
+   "id": "dev_hard_air_003",
+   "split": "hard_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 5.05,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.93,
+      "cl_max": null,
+      "cd_max": 0.01956,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 6.62,
+      "alpha": null,
+      "cl": 0.541,
+      "cl_tol": 0.026,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01199,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 6.87,
+      "alpha": null,
+      "cl": 0.502,
+      "cl_tol": 0.026,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01162,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.322,
+    "cm_min": -0.064,
+    "thickness": {
+     "min": 0.076,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.128606,
+    0.226722,
+    0.07859,
+    0.265788,
+    0.072389,
+    0.203002,
+    0.061986,
+    0.07929,
+    -0.134564,
+    -0.09888,
+    -0.006063,
+    -0.031959,
+    0.077531,
+    -0.116595,
+    0.182939,
+    -0.138159,
+    0.024112,
+    0.0
+   ],
+   "source": "hn274s",
+   "shape": "search",
+   "gap_to_published": 0.00746
+  },
+  {
+   "id": "dev_hard_air_004",
+   "split": "hard_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 24.66,
+      "alpha": null,
+      "cl": 0.676,
+      "cl_tol": 0.029,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00947,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 41.79,
+      "alpha": null,
+      "cl": 0.236,
+      "cl_tol": 0.032,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00687,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 47.02,
+      "alpha": null,
+      "cl": 0.186,
+      "cl_tol": 0.03,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00679,
+      "objective": null
+     },
+     {
+      "name": "v4",
+      "re": null,
+      "speed_mps": 61.3,
+      "alpha": null,
+      "cl": 0.109,
+      "cl_tol": 0.044,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00747,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.106,
+    "cm_min": -0.091,
+    "thickness": {
+     "min": 0.037,
+     "max": 0.053,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.084306,
+    0.092828,
+    0.104792,
+    0.115766,
+    0.106121,
+    0.133358,
+    0.062582,
+    0.144654,
+    -0.072516,
+    -0.039462,
+    0.001423,
+    0.02218,
+    0.019512,
+    0.005379,
+    0.112253,
+    0.126888,
+    0.084775,
+    0.004868
+   ],
+   "source": "mid022",
+   "shape": "search",
+   "gap_to_published": 0.00423
+  },
+  {
+   "id": "dev_hard_air_005",
+   "split": "hard_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 20.37,
+      "alpha": null,
+      "cl": 0.927,
+      "cl_tol": 0.032,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01167,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 38.21,
+      "alpha": null,
+      "cl": 0.263,
+      "cl_tol": 0.034,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00746,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.212,
+    "cm_min": -0.016,
+    "thickness": {
+     "min": 0.135,
+     "max": 0.144,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.169822,
+    0.202608,
+    0.252178,
+    0.252337,
+    0.296845,
+    0.136408,
+    0.168895,
+    -0.080595,
+    -0.167561,
+    -0.138736,
+    -0.088706,
+    -0.166063,
+    -0.074638,
+    -0.126827,
+    -0.043321,
+    -0.153746,
+    0.227601,
+    0.001968
+   ],
+   "source": "hg42",
+   "shape": "search",
+   "gap_to_published": 0.00998
+  },
+  {
+   "id": "dev_hard_air_006",
+   "split": "hard_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 12.33,
+      "alpha": null,
+      "cl": 1.068,
+      "cl_tol": 0.045,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01602,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 17.66,
+      "alpha": null,
+      "cl": 0.521,
+      "cl_tol": 0.045,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01022,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.172,
+    "cm_min": -0.086,
+    "thickness": {
+     "min": 0.085,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.119503,
+    0.228883,
+    0.068187,
+    0.470562,
+    -0.122408,
+    0.455184,
+    0.086093,
+    0.158355,
+    -0.131312,
+    -0.02504,
+    -0.130365,
+    0.108135,
+    -0.070842,
+    -0.009874,
+    0.138128,
+    -0.26018,
+    0.141446,
+    0.002071
+   ],
+   "source": "nlr1t",
+   "shape": "search",
+   "gap_to_published": 0.00584
+  },
+  {
+   "id": "dev_hard_air_007",
+   "split": "hard_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 22.44,
+      "alpha": null,
+      "cl": 0.797,
+      "cl_tol": 0.039,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00864,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 51.52,
+      "alpha": null,
+      "cl": 0.151,
+      "cl_tol": 0.022,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00665,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.181,
+    "cm_min": -0.102,
+    "thickness": {
+     "min": 0.082,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.055207,
+    0.002373,
+    0.303814,
+    0.046827,
+    0.310943,
+    0.102802,
+    0.29586,
+    0.099047,
+    -0.157028,
+    -0.26283,
+    0.105803,
+    -0.195749,
+    0.107326,
+    -0.111935,
+    0.186569,
+    -0.002353,
+    0.563494,
+    0.0
+   ],
+   "source": "sd6080",
+   "shape": "search",
+   "gap_to_published": 0.00624
+  },
+  {
+   "id": "dev_hard_air_008",
+   "split": "hard_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 15.0,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.898,
+      "cl_max": null,
+      "cd_max": 0.0139,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 23.49,
+      "alpha": null,
+      "cl": 0.366,
+      "cl_tol": 0.022,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01063,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 31.47,
+      "alpha": null,
+      "cl": 0.204,
+      "cl_tol": 0.035,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01017,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.196,
+    "cm_min": null,
+    "thickness": {
+     "min": 0.125,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.160057,
+    0.102705,
+    0.493468,
+    0.08441,
+    0.449739,
+    0.186571,
+    0.374732,
+    0.29077,
+    -0.201742,
+    -0.302579,
+    0.17485,
+    -0.232962,
+    0.057606,
+    0.013267,
+    0.073692,
+    0.020136,
+    0.555412,
+    0.0
+   ],
+   "source": "e422",
+   "shape": "search",
+   "gap_to_published": 0.00746
+  },
+  {
+   "id": "dev_hard_air_009",
+   "split": "hard_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 18.15,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.744,
+      "cl_max": null,
+      "cd_max": 0.00967,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 26.01,
+      "alpha": null,
+      "cl": 0.362,
+      "cl_tol": 0.044,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00594,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 39.68,
+      "alpha": null,
+      "cl": 0.155,
+      "cl_tol": 0.028,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00528,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.297,
+    "cm_min": -0.076,
+    "thickness": {
+     "min": 0.086,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.096918,
+    0.144206,
+    0.156817,
+    0.208367,
+    0.172852,
+    0.187306,
+    0.228479,
+    0.153042,
+    -0.092073,
+    -0.127551,
+    -0.0304,
+    -0.071726,
+    -0.039843,
+    -0.067987,
+    0.002432,
+    0.004929,
+    0.165188,
+    0.0
+   ],
+   "source": "tp210-10",
+   "shape": "search",
+   "gap_to_published": 0.00314
+  },
+  {
+   "id": "dev_hard_air_010",
+   "split": "hard_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 16.66,
+      "alpha": null,
+      "cl": 0.898,
+      "cl_tol": 0.035,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01057,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 32.63,
+      "alpha": null,
+      "cl": 0.234,
+      "cl_tol": 0.036,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00653,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 34.49,
+      "alpha": null,
+      "cl": 0.21,
+      "cl_tol": 0.045,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00641,
+      "objective": null
+     },
+     {
+      "name": "v4",
+      "re": null,
+      "speed_mps": 40.72,
+      "alpha": null,
+      "cl": 0.15,
+      "cl_tol": 0.045,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00609,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.304,
+    "cm_min": -0.15,
+    "thickness": {
+     "min": 0.123,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.134958,
+    0.249135,
+    0.126349,
+    0.395737,
+    0.044219,
+    0.456987,
+    0.127619,
+    0.420501,
+    -0.123522,
+    -0.122372,
+    -0.22257,
+    0.19798,
+    -0.653494,
+    0.529014,
+    -0.273897,
+    0.218723,
+    0.038193,
+    0.000735
+   ],
+   "source": "du80141",
+   "shape": "search",
+   "gap_to_published": 0.00878
+  },
+  {
+   "id": "dev_hard_air_011",
+   "split": "hard_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 8.92,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.95,
+      "cl_max": null,
+      "cd_max": 0.01841,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 15.82,
+      "alpha": null,
+      "cl": 0.302,
+      "cl_tol": 0.035,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00876,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 20.26,
+      "alpha": null,
+      "cl": 0.184,
+      "cl_tol": 0.038,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00784,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.192,
+    "cm_min": -0.067,
+    "thickness": {
+     "min": 0.086,
+     "max": 0.097,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.103567,
+    0.098548,
+    0.242283,
+    0.144389,
+    0.180508,
+    0.186933,
+    0.074912,
+    0.275684,
+    -0.103619,
+    -0.181847,
+    0.081259,
+    -0.17208,
+    -0.017607,
+    -0.046852,
+    -0.055348,
+    -0.001353,
+    0.323179,
+    0.002703
+   ],
+   "source": "bacnlf",
+   "shape": "search",
+   "gap_to_published": 0.0052
+  },
+  {
+   "id": "dev_hard_air_012",
+   "split": "hard_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 5.57,
+      "alpha": null,
+      "cl": 1.057,
+      "cl_tol": 0.048,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01786,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 7.19,
+      "alpha": null,
+      "cl": 0.634,
+      "cl_tol": 0.04,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01152,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 7.88,
+      "alpha": null,
+      "cl": 0.528,
+      "cl_tol": 0.033,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01026,
+      "objective": null
+     },
+     {
+      "name": "v4",
+      "re": null,
+      "speed_mps": 12.08,
+      "alpha": null,
+      "cl": 0.225,
+      "cl_tol": 0.025,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00821,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.304,
+    "cm_min": -0.087,
+    "thickness": {
+     "min": 0.081,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.125716,
+    0.224198,
+    0.105061,
+    0.330786,
+    0.074057,
+    0.195271,
+    0.237817,
+    0.155467,
+    -0.07952,
+    -0.112064,
+    0.052673,
+    -0.137543,
+    0.081837,
+    -0.081893,
+    0.079412,
+    0.015617,
+    0.080396,
+    0.0
+   ],
+   "source": "mh117",
+   "shape": "search",
+   "gap_to_published": 0.00334
+  },
+  {
+   "id": "dev_hard_air_013",
+   "split": "hard_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 8.64,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.903,
+      "cl_max": null,
+      "cd_max": 0.0125,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 22.2,
+      "alpha": null,
+      "cl": 0.137,
+      "cl_tol": 0.033,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00778,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.278,
+    "cm_min": -0.121,
+    "thickness": {
+     "min": 0.11,
+     "max": 0.122,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.1498,
+    0.08319,
+    0.357332,
+    0.01932,
+    0.356747,
+    0.246208,
+    0.102507,
+    0.424736,
+    -0.158475,
+    -0.089195,
+    -0.193733,
+    0.047893,
+    -0.276353,
+    0.171232,
+    -0.207591,
+    0.212397,
+    0.150307,
+    0.000332
+   ],
+   "source": "tasopt-c120",
+   "shape": "search",
+   "gap_to_published": 0.00647
+  },
+  {
+   "id": "dev_hard_air_014",
+   "split": "hard_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 13.17,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.96,
+      "cl_max": null,
+      "cd_max": 0.01708,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 15.93,
+      "alpha": null,
+      "cl": 0.656,
+      "cl_tol": 0.035,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01251,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 31.18,
+      "alpha": null,
+      "cl": 0.171,
+      "cl_tol": 0.021,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00949,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.161,
+    "cm_min": null,
+    "thickness": {
+     "min": 0.134,
+     "max": 0.146,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.20937,
+    0.2505,
+    0.247987,
+    0.29196,
+    0.247726,
+    0.225241,
+    0.374848,
+    0.141208,
+    -0.165087,
+    -0.134441,
+    -0.0942,
+    -0.110953,
+    -0.07871,
+    -0.029788,
+    -0.025539,
+    0.056137,
+    0.141805,
+    0.0
+   ],
+   "source": "fx84w150",
+   "shape": "search",
+   "gap_to_published": 0.00492
+  },
+  {
+   "id": "dev_hard_air_015",
+   "split": "hard_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 12.95,
+      "alpha": null,
+      "cl": 0.794,
+      "cl_tol": 0.023,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01148,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 17.68,
+      "alpha": null,
+      "cl": 0.426,
+      "cl_tol": 0.041,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00749,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 31.29,
+      "alpha": null,
+      "cl": 0.136,
+      "cl_tol": 0.028,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00597,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.209,
+    "cm_min": -0.077,
+    "thickness": {
+     "min": 0.069,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.098715,
+    0.138335,
+    0.163298,
+    0.164881,
+    0.115255,
+    0.188671,
+    0.088808,
+    0.214558,
+    -0.084839,
+    -0.101182,
+    0.002403,
+    -0.079452,
+    -0.015381,
+    -0.012877,
+    -0.018039,
+    0.065446,
+    0.133123,
+    0.0
+   ],
+   "source": "hn360",
+   "shape": "search",
+   "gap_to_published": 0.00269
+  },
+  {
+   "id": "dev_hard_air_016",
+   "split": "hard_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 23.08,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.907,
+      "cl_max": null,
+      "cd_max": 0.0134,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 44.8,
+      "alpha": null,
+      "cl": 0.241,
+      "cl_tol": 0.048,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00847,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.124,
+    "cm_min": null,
+    "thickness": {
+     "min": 0.12,
+     "max": 0.132,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.112692,
+    0.151851,
+    0.339584,
+    0.150705,
+    0.339996,
+    0.180142,
+    0.339974,
+    0.18044,
+    -0.178652,
+    -0.145543,
+    -0.096913,
+    -0.036262,
+    -0.110061,
+    -0.019907,
+    0.061163,
+    0.030872,
+    0.346762,
+    5e-06
+   ],
+   "source": "goe426",
+   "shape": "search",
+   "gap_to_published": 0.0048
+  },
+  {
+   "id": "dev_hard_air_017",
+   "split": "hard_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 9.31,
+      "alpha": null,
+      "cl": 0.835,
+      "cl_tol": 0.049,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01195,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 13.42,
+      "alpha": null,
+      "cl": 0.402,
+      "cl_tol": 0.025,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.0076,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 18.57,
+      "alpha": null,
+      "cl": 0.21,
+      "cl_tol": 0.03,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00645,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.303,
+    "cm_min": -0.061,
+    "thickness": {
+     "min": 0.078,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.113797,
+    0.201089,
+    0.104378,
+    0.267115,
+    0.107303,
+    0.130392,
+    0.258023,
+    0.04108,
+    -0.071608,
+    -0.07041,
+    -0.033624,
+    -0.071431,
+    -0.012715,
+    -0.065919,
+    0.056431,
+    -0.073669,
+    0.063554,
+    0.0
+   ],
+   "source": "hn276sa",
+   "shape": "search",
+   "gap_to_published": 0.00432
+  },
+  {
+   "id": "dev_hard_air_018",
+   "split": "hard_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 16.8,
+      "alpha": null,
+      "cl": 0.759,
+      "cl_tol": 0.033,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00859,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 22.65,
+      "alpha": null,
+      "cl": 0.418,
+      "cl_tol": 0.022,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00688,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.289,
+    "cm_min": -0.088,
+    "thickness": {
+     "min": 0.107,
+     "max": 0.115,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.149557,
+    0.157958,
+    0.224578,
+    0.165749,
+    0.285959,
+    0.131705,
+    0.333061,
+    0.166711,
+    -0.104045,
+    -0.159957,
+    0.024702,
+    -0.250292,
+    0.052807,
+    -0.057703,
+    -0.140448,
+    0.089074,
+    0.111374,
+    5.7e-05
+   ],
+   "source": "rae69ck",
+   "shape": "search",
+   "gap_to_published": 0.00453
+  },
+  {
+   "id": "dev_hard_air_019",
+   "split": "hard_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 21.92,
+      "alpha": null,
+      "cl": 1.033,
+      "cl_tol": 0.047,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01061,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 40.16,
+      "alpha": null,
+      "cl": 0.308,
+      "cl_tol": 0.039,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00739,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 43.73,
+      "alpha": null,
+      "cl": 0.26,
+      "cl_tol": 0.024,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.0078,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.169,
+    "cm_min": -0.136,
+    "thickness": {
+     "min": 0.084,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.119548,
+    0.098698,
+    0.345453,
+    -0.079454,
+    0.599894,
+    -0.086141,
+    0.389913,
+    0.212939,
+    -0.097401,
+    -0.149527,
+    0.203724,
+    -0.434041,
+    0.433314,
+    -0.3328,
+    0.40498,
+    0.004573,
+    0.199526,
+    9.9e-05
+   ],
+   "source": "HL73-650rev",
+   "shape": "search",
+   "gap_to_published": 0.00817
+  },
+  {
+   "id": "dev_hard_air_020",
+   "split": "hard_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 24.75,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.878,
+      "cl_max": null,
+      "cd_max": 0.01266,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 55.16,
+      "alpha": null,
+      "cl": 0.177,
+      "cl_tol": 0.035,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00686,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.113,
+    "cm_min": -0.043,
+    "thickness": {
+     "min": 0.079,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0038,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.121471,
+    0.202032,
+    0.102176,
+    0.319774,
+    0.038816,
+    0.259144,
+    0.10332,
+    0.104907,
+    -0.092991,
+    -0.029927,
+    -0.080601,
+    0.103094,
+    -0.155105,
+    -0.099308,
+    0.056213,
+    -0.148614,
+    0.053804,
+    0.004086
+   ],
+   "source": "m17",
+   "shape": "search",
+   "gap_to_published": 0.00457
+  },
+  {
+   "id": "dev_hard_air_021",
+   "split": "hard_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 11.17,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 1.123,
+      "cl_max": null,
+      "cd_max": 0.01281,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 22.0,
+      "alpha": null,
+      "cl": 0.29,
+      "cl_tol": 0.043,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00887,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.317,
+    "cm_min": -0.155,
+    "thickness": {
+     "min": 0.143,
+     "max": 0.157,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.211173,
+    0.286994,
+    0.168536,
+    0.429989,
+    0.091969,
+    0.540453,
+    0.104573,
+    0.461904,
+    -0.118493,
+    -0.19285,
+    -0.023306,
+    -0.315661,
+    0.122444,
+    -0.115606,
+    -0.067587,
+    0.2458,
+    -0.03136,
+    0.0
+   ],
+   "source": "e557",
+   "shape": "search",
+   "gap_to_published": 0.00777
+  },
+  {
+   "id": "dev_hard_air_022",
+   "split": "hard_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 23.76,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.989,
+      "cl_max": null,
+      "cd_max": 0.00947,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 42.77,
+      "alpha": null,
+      "cl": 0.305,
+      "cl_tol": 0.045,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00574,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 47.98,
+      "alpha": null,
+      "cl": 0.243,
+      "cl_tol": 0.048,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00558,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.246,
+    "cm_min": -0.072,
+    "thickness": {
+     "min": 0.101,
+     "max": 0.11,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.151199,
+    0.219413,
+    0.188943,
+    0.262675,
+    0.247596,
+    0.218857,
+    0.234176,
+    0.098999,
+    -0.070193,
+    -0.059972,
+    -0.046149,
+    -0.038962,
+    -0.074811,
+    -0.003553,
+    -0.076234,
+    0.020914,
+    0.024421,
+    0.0
+   ],
+   "source": "mh70",
+   "shape": "search",
+   "gap_to_published": 0.00541
+  },
+  {
+   "id": "dev_hard_air_023",
+   "split": "hard_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 19.08,
+      "alpha": null,
+      "cl": 0.967,
+      "cl_tol": 0.031,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.0088,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 23.05,
+      "alpha": null,
+      "cl": 0.663,
+      "cl_tol": 0.047,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.0065,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 37.52,
+      "alpha": null,
+      "cl": 0.25,
+      "cl_tol": 0.041,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00793,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.271,
+    "cm_min": -0.148,
+    "thickness": {
+     "min": 0.05,
+     "max": 0.062,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0035,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.121969,
+    0.316874,
+    -0.077747,
+    0.465746,
+    -0.022244,
+    0.299463,
+    0.132985,
+    0.248554,
+    -0.061192,
+    0.118845,
+    -0.122762,
+    0.215357,
+    -0.047115,
+    0.183623,
+    0.05041,
+    0.235679,
+    -0.178372,
+    0.003786
+   ],
+   "source": "BE5045FVNC2t",
+   "shape": "search",
+   "gap_to_published": 0.00509
+  },
+  {
+   "id": "dev_hard_air_024",
+   "split": "hard_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 5.68,
+      "alpha": null,
+      "cl": 0.96,
+      "cl_tol": 0.023,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01652,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 7.96,
+      "alpha": null,
+      "cl": 0.489,
+      "cl_tol": 0.026,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01032,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 9.18,
+      "alpha": null,
+      "cl": 0.368,
+      "cl_tol": 0.025,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00938,
+      "objective": null
+     },
+     {
+      "name": "v4",
+      "re": null,
+      "speed_mps": 11.53,
+      "alpha": null,
+      "cl": 0.233,
+      "cl_tol": 0.037,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00848,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.311,
+    "cm_min": -0.086,
+    "thickness": {
+     "min": 0.092,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.14,
+    0.253827,
+    0.097452,
+    0.328074,
+    0.105476,
+    0.18605,
+    0.243442,
+    0.159542,
+    -0.112276,
+    -0.058382,
+    -0.068139,
+    -0.053647,
+    -0.073096,
+    0.026091,
+    -0.051691,
+    0.06052,
+    0.008384,
+    0.0
+   ],
+   "source": "hq2511",
+   "shape": "search",
+   "gap_to_published": 0.0032
+  },
+  {
+   "id": "dev_hard_air_025",
+   "split": "hard_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 10.13,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.896,
+      "cl_max": null,
+      "cd_max": 0.01513,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 14.68,
+      "alpha": null,
+      "cl": 0.426,
+      "cl_tol": 0.045,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.0093,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 14.8,
+      "alpha": null,
+      "cl": 0.419,
+      "cl_tol": 0.034,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00924,
+      "objective": null
+     },
+     {
+      "name": "v4",
+      "re": null,
+      "speed_mps": 25.74,
+      "alpha": null,
+      "cl": 0.139,
+      "cl_tol": 0.03,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00687,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.198,
+    "cm_min": null,
+    "thickness": {
+     "min": 0.079,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.114272,
+    0.206381,
+    0.108213,
+    0.259567,
+    0.10712,
+    0.147373,
+    0.210166,
+    0.087818,
+    -0.088104,
+    -0.042256,
+    -0.090875,
+    -0.012313,
+    -0.016333,
+    -0.163281,
+    0.173297,
+    -0.219187,
+    0.069328,
+    0.0
+   ],
+   "source": "jwl075",
+   "shape": "search",
+   "gap_to_published": 0.00347
+  },
+  {
+   "id": "dev_hard_air_026",
+   "split": "hard_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 16.06,
+      "alpha": null,
+      "cl": 0.699,
+      "cl_tol": 0.046,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01105,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 20.65,
+      "alpha": null,
+      "cl": 0.422,
+      "cl_tol": 0.027,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00834,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.154,
+    "cm_min": -0.076,
+    "thickness": {
+     "min": 0.064,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.120015,
+    0.220526,
+    -0.001283,
+    0.325255,
+    0.037312,
+    0.122681,
+    0.232394,
+    0.062703,
+    -0.086444,
+    -0.058487,
+    -0.047558,
+    0.019333,
+    -0.000591,
+    -0.09669,
+    0.215111,
+    -0.170797,
+    -0.05112,
+    0.0
+   ],
+   "source": "hn315s",
+   "shape": "search",
+   "gap_to_published": 0.0052
+  },
+  {
+   "id": "dev_hard_air_027",
+   "split": "hard_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 14.79,
+      "alpha": null,
+      "cl": 1.056,
+      "cl_tol": 0.024,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01203,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 19.82,
+      "alpha": null,
+      "cl": 0.588,
+      "cl_tol": 0.044,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00716,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 20.0,
+      "alpha": null,
+      "cl": 0.577,
+      "cl_tol": 0.041,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00719,
+      "objective": null
+     },
+     {
+      "name": "v4",
+      "re": null,
+      "speed_mps": 37.88,
+      "alpha": null,
+      "cl": 0.161,
+      "cl_tol": 0.049,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.0085,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.241,
+    "cm_min": -0.112,
+    "thickness": {
+     "min": 0.062,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.112943,
+    0.15491,
+    0.154665,
+    0.363397,
+    -0.139932,
+    0.532069,
+    -0.033575,
+    0.272952,
+    -0.110412,
+    -0.044891,
+    0.048834,
+    0.023192,
+    -0.015057,
+    0.041081,
+    0.055448,
+    0.087522,
+    0.188128,
+    0.0
+   ],
+   "source": "lrn1007",
+   "shape": "search",
+   "gap_to_published": 0.00611
+  },
+  {
+   "id": "dev_hard_air_028",
+   "split": "hard_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 19.94,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.585,
+      "cl_max": null,
+      "cd_max": 0.00896,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 28.0,
+      "alpha": null,
+      "cl": 0.297,
+      "cl_tol": 0.029,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00625,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 39.29,
+      "alpha": null,
+      "cl": 0.151,
+      "cl_tol": 0.034,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00541,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.199,
+    "cm_min": null,
+    "thickness": {
+     "min": 0.066,
+     "max": 0.079,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.080715,
+    0.124006,
+    0.132166,
+    0.203567,
+    0.036188,
+    0.269703,
+    0.062661,
+    0.174778,
+    -0.074214,
+    -0.138107,
+    0.050324,
+    -0.124859,
+    0.039999,
+    -0.079881,
+    0.042319,
+    -0.051614,
+    0.196385,
+    0.002366
+   ],
+   "source": "ag36",
+   "shape": "search",
+   "gap_to_published": 0.00242
+  },
+  {
+   "id": "dev_hard_air_029",
+   "split": "hard_air",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 7.81,
+      "alpha": null,
+      "cl": 0.765,
+      "cl_tol": 0.034,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01104,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 10.87,
+      "alpha": null,
+      "cl": 0.395,
+      "cl_tol": 0.049,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00729,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 12.95,
+      "alpha": null,
+      "cl": 0.279,
+      "cl_tol": 0.031,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00673,
+      "objective": null
+     },
+     {
+      "name": "v4",
+      "re": null,
+      "speed_mps": 15.63,
+      "alpha": null,
+      "cl": 0.191,
+      "cl_tol": 0.025,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00618,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.33,
+    "cm_min": null,
+    "thickness": {
+     "min": 0.06,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.092282,
+    0.113306,
+    0.181991,
+    0.136018,
+    0.140753,
+    0.170227,
+    0.079707,
+    0.206093,
+    -0.079159,
+    -0.084623,
+    0.036493,
+    -0.090287,
+    0.021943,
+    0.003671,
+    -0.021116,
+    0.088816,
+    0.160899,
+    0.0
+   ],
+   "source": "hn419",
+   "shape": "search",
+   "gap_to_published": 0.00393
+  },
+  {
+   "id": "dev_water_000",
+   "split": "water",
+   "goal": {
+    "medium": "water",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 3.83,
+      "alpha": null,
+      "cl": 0.74,
+      "cl_tol": 0.032,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01633,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 7.9,
+      "alpha": null,
+      "cl": 0.174,
+      "cl_tol": 0.027,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00785,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.19,
+    "cm_min": -0.105,
+    "thickness": {
+     "min": 0.139,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": {
+     "depth_m": 0.37,
+     "margin": 0.1,
+     "rho_kg_m3": 1000.0,
+     "p_atm_pa": 101325.0,
+     "p_v_pa": 2339.0
+    },
+    "ncrit": 4.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.175171,
+    0.133014,
+    0.218224,
+    0.180661,
+    0.216342,
+    0.297267,
+    0.194504,
+    0.42318,
+    -0.170839,
+    0.027615,
+    -0.425721,
+    0.24447,
+    -0.805781,
+    0.251217,
+    -0.341434,
+    0.226453,
+    -0.040459,
+    0.00039
+   ],
+   "source": "tasopt-c140",
+   "shape": "bump",
+   "gap_to_published": 0.00529
+  },
+  {
+   "id": "dev_water_001",
+   "split": "water",
+   "goal": {
+    "medium": "water",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 3.67,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.843,
+      "cl_max": null,
+      "cd_max": 0.00863,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 6.95,
+      "alpha": null,
+      "cl": 0.235,
+      "cl_tol": 0.021,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00555,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 7.01,
+      "alpha": null,
+      "cl": 0.231,
+      "cl_tol": 0.028,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00557,
+      "objective": null
+     },
+     {
+      "name": "v4",
+      "re": null,
+      "speed_mps": 8.41,
+      "alpha": null,
+      "cl": 0.16,
+      "cl_tol": 0.031,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00546,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.178,
+    "cm_min": -0.037,
+    "thickness": {
+     "min": 0.152,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": {
+     "depth_m": 0.65,
+     "margin": 0.1,
+     "rho_kg_m3": 1000.0,
+     "p_atm_pa": 101325.0,
+     "p_v_pa": 2339.0
+    },
+    "ncrit": 4.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.140367,
+    0.191931,
+    0.405184,
+    0.055263,
+    0.5692,
+    0.224083,
+    0.030593,
+    0.250568,
+    -0.099586,
+    -0.167271,
+    -0.086279,
+    -0.121533,
+    -0.189302,
+    -0.114282,
+    -0.197046,
+    -0.089417,
+    0.132435,
+    7.9e-05
+   ],
+   "source": "mb253515sm",
+   "shape": "search",
+   "gap_to_published": 0.00703
+  },
+  {
+   "id": "dev_water_002",
+   "split": "water",
+   "goal": {
+    "medium": "water",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 4.55,
+      "alpha": null,
+      "cl": 0.948,
+      "cl_tol": 0.042,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01015,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 6.87,
+      "alpha": null,
+      "cl": 0.416,
+      "cl_tol": 0.03,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00585,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.164,
+    "cm_min": null,
+    "thickness": {
+     "min": 0.074,
+     "max": 0.087,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": {
+     "depth_m": 0.89,
+     "margin": 0.1,
+     "rho_kg_m3": 1000.0,
+     "p_atm_pa": 101325.0,
+     "p_v_pa": 2339.0
+    },
+    "ncrit": 4.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.112936,
+    0.13963,
+    0.196323,
+    0.249429,
+    0.109273,
+    0.028575,
+    0.206617,
+    -0.05036,
+    -0.105682,
+    -0.138807,
+    0.099383,
+    -0.14267,
+    0.13842,
+    -0.12242,
+    0.079829,
+    -0.12489,
+    0.372587,
+    0.0
+   ],
+   "source": "fad17",
+   "shape": "search",
+   "gap_to_published": 0.00994
+  },
+  {
+   "id": "dev_water_003",
+   "split": "water",
+   "goal": {
+    "medium": "water",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 5.76,
+      "alpha": null,
+      "cl": 0.794,
+      "cl_tol": 0.035,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01142,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 8.12,
+      "alpha": null,
+      "cl": 0.4,
+      "cl_tol": 0.021,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01065,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.206,
+    "cm_min": -0.095,
+    "thickness": {
+     "min": 0.141,
+     "max": 0.169,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0034,
+    "cavitation": {
+     "depth_m": 0.57,
+     "margin": 0.1,
+     "rho_kg_m3": 1000.0,
+     "p_atm_pa": 101325.0,
+     "p_v_pa": 2339.0
+    },
+    "ncrit": 4.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.173953,
+    0.246184,
+    0.333839,
+    0.276792,
+    0.353118,
+    0.231453,
+    0.280901,
+    0.227805,
+    -0.198229,
+    -0.316867,
+    0.17674,
+    -0.389225,
+    0.167151,
+    -0.237929,
+    0.000214,
+    -0.069819,
+    0.488285,
+    0.003628
+   ],
+   "source": "mid321d",
+   "shape": "bump",
+   "gap_to_published": 0.00779
+  },
+  {
+   "id": "dev_water_004",
+   "split": "water",
+   "goal": {
+    "medium": "water",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 5.5,
+      "alpha": null,
+      "cl": 0.914,
+      "cl_tol": 0.022,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00796,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 12.31,
+      "alpha": null,
+      "cl": 0.183,
+      "cl_tol": 0.023,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.0074,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.096,
+    "cm_min": -0.13,
+    "thickness": {
+     "min": 0.125,
+     "max": 0.137,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": {
+     "depth_m": 0.4,
+     "margin": 0.1,
+     "rho_kg_m3": 1000.0,
+     "p_atm_pa": 101325.0,
+     "p_v_pa": 2339.0
+    },
+    "ncrit": 4.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.10884,
+    0.224561,
+    0.23521,
+    0.26276,
+    0.373449,
+    0.327602,
+    0.293048,
+    0.302473,
+    -0.155665,
+    -0.211927,
+    -0.024303,
+    -0.091069,
+    0.028049,
+    -0.17315,
+    0.076399,
+    -0.018003,
+    0.246997,
+    0.0
+   ],
+   "source": "goe619",
+   "shape": "search",
+   "gap_to_published": 0.00729
+  },
+  {
+   "id": "dev_water_005",
+   "split": "water",
+   "goal": {
+    "medium": "water",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 5.25,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.748,
+      "cl_max": null,
+      "cd_max": 0.00696,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 6.55,
+      "alpha": null,
+      "cl": 0.479,
+      "cl_tol": 0.038,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00517,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 8.42,
+      "alpha": null,
+      "cl": 0.29,
+      "cl_tol": 0.04,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00491,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.182,
+    "cm_min": -0.075,
+    "thickness": {
+     "min": 0.101,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": {
+     "depth_m": 0.65,
+     "margin": 0.1,
+     "rho_kg_m3": 1000.0,
+     "p_atm_pa": 101325.0,
+     "p_v_pa": 2339.0
+    },
+    "ncrit": 4.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.099982,
+    0.191414,
+    0.151817,
+    0.277217,
+    0.215767,
+    0.286399,
+    0.139807,
+    0.17856,
+    -0.073555,
+    -0.084566,
+    -0.009917,
+    -0.132984,
+    0.004913,
+    -0.157096,
+    0.020179,
+    -0.158504,
+    0.11363,
+    0.0
+   ],
+   "source": "tempest3",
+   "shape": "search",
+   "gap_to_published": 0.00942
+  },
+  {
+   "id": "dev_water_006",
+   "split": "water",
+   "goal": {
+    "medium": "water",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 5.15,
+      "alpha": null,
+      "cl": 0.714,
+      "cl_tol": 0.021,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01016,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 6.31,
+      "alpha": null,
+      "cl": 0.475,
+      "cl_tol": 0.042,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00775,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 11.1,
+      "alpha": null,
+      "cl": 0.153,
+      "cl_tol": 0.044,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00828,
+      "objective": null
+     },
+     {
+      "name": "v4",
+      "re": null,
+      "speed_mps": 12.23,
+      "alpha": null,
+      "cl": 0.127,
+      "cl_tol": 0.02,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.0094,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.205,
+    "cm_min": -0.071,
+    "thickness": {
+     "min": 0.068,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": {
+     "depth_m": 0.65,
+     "margin": 0.1,
+     "rho_kg_m3": 1000.0,
+     "p_atm_pa": 101325.0,
+     "p_v_pa": 2339.0
+    },
+    "ncrit": 4.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.121832,
+    0.135722,
+    0.188118,
+    0.122283,
+    0.172144,
+    0.233403,
+    0.048405,
+    0.214519,
+    -0.101311,
+    -0.16286,
+    0.052469,
+    -0.176437,
+    0.014266,
+    -0.037452,
+    -0.131261,
+    0.083223,
+    0.21553,
+    0.0
+   ],
+   "source": "hn333",
+   "shape": "bump",
+   "gap_to_published": 0.00342
+  },
+  {
+   "id": "dev_water_007",
+   "split": "water",
+   "goal": {
+    "medium": "water",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 4.64,
+      "alpha": null,
+      "cl": 0.529,
+      "cl_tol": 0.036,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.0055,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 7.85,
+      "alpha": null,
+      "cl": 0.184,
+      "cl_tol": 0.049,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00422,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 7.91,
+      "alpha": null,
+      "cl": 0.182,
+      "cl_tol": 0.034,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00425,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.208,
+    "cm_min": -0.042,
+    "thickness": {
+     "min": 0.117,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": {
+     "depth_m": 0.87,
+     "margin": 0.1,
+     "rho_kg_m3": 1000.0,
+     "p_atm_pa": 101325.0,
+     "p_v_pa": 2339.0
+    },
+    "ncrit": 4.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.086249,
+    0.260386,
+    0.005218,
+    0.609576,
+    -0.274798,
+    0.827893,
+    -0.042872,
+    0.114349,
+    -0.061232,
+    -0.088043,
+    -0.110253,
+    -0.028964,
+    -0.18664,
+    -0.108253,
+    -0.118244,
+    -0.235561,
+    0.007027,
+    0.0
+   ],
+   "source": "ah93k131",
+   "shape": "search",
+   "gap_to_published": 0.01234
+  },
+  {
+   "id": "dev_water_008",
+   "split": "water",
+   "goal": {
+    "medium": "water",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 4.79,
+      "alpha": null,
+      "cl": 0.882,
+      "cl_tol": 0.039,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.0078,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 5.98,
+      "alpha": null,
+      "cl": 0.567,
+      "cl_tol": 0.036,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00576,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 6.48,
+      "alpha": null,
+      "cl": 0.484,
+      "cl_tol": 0.033,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00546,
+      "objective": null
+     },
+     {
+      "name": "v4",
+      "re": null,
+      "speed_mps": 8.03,
+      "alpha": null,
+      "cl": 0.315,
+      "cl_tol": 0.049,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00512,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.181,
+    "cm_min": -0.044,
+    "thickness": {
+     "min": 0.103,
+     "max": 0.116,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": {
+     "depth_m": 0.76,
+     "margin": 0.1,
+     "rho_kg_m3": 1000.0,
+     "p_atm_pa": 101325.0,
+     "p_v_pa": 2339.0
+    },
+    "ncrit": 4.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.123658,
+    0.151742,
+    0.329749,
+    0.13439,
+    0.326539,
+    0.248581,
+    -0.140219,
+    0.196883,
+    -0.082166,
+    -0.123262,
+    0.056518,
+    -0.198317,
+    0.087324,
+    -0.171485,
+    0.030248,
+    -0.125044,
+    0.230583,
+    0.0
+   ],
+   "source": "hm55",
+   "shape": "search",
+   "gap_to_published": 0.00922
+  },
+  {
+   "id": "dev_water_009",
+   "split": "water",
+   "goal": {
+    "medium": "water",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 3.91,
+      "alpha": null,
+      "cl": 0.999,
+      "cl_tol": 0.049,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.02231,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 4.93,
+      "alpha": null,
+      "cl": 0.63,
+      "cl_tol": 0.021,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01242,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 5.93,
+      "alpha": null,
+      "cl": 0.436,
+      "cl_tol": 0.028,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00777,
+      "objective": null
+     },
+     {
+      "name": "v4",
+      "re": null,
+      "speed_mps": 7.54,
+      "alpha": null,
+      "cl": 0.269,
+      "cl_tol": 0.029,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00695,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.151,
+    "cm_min": null,
+    "thickness": {
+     "min": 0.075,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": {
+     "depth_m": 0.9,
+     "margin": 0.1,
+     "rho_kg_m3": 1000.0,
+     "p_atm_pa": 101325.0,
+     "p_v_pa": 2339.0
+    },
+    "ncrit": 4.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.092664,
+    0.168967,
+    0.153561,
+    0.139025,
+    0.173695,
+    0.248513,
+    -0.042081,
+    0.160737,
+    -0.124475,
+    -0.134292,
+    -0.037475,
+    -0.145693,
+    -0.046235,
+    -0.077181,
+    0.096545,
+    -0.022997,
+    0.059554,
+    0.0
+   ],
+   "source": "hq1585",
+   "shape": "bump",
+   "gap_to_published": 0.0068
+  },
+  {
+   "id": "dev_water_010",
+   "split": "water",
+   "goal": {
+    "medium": "water",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 3.76,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.756,
+      "cl_max": null,
+      "cd_max": 0.01037,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 5.73,
+      "alpha": null,
+      "cl": 0.325,
+      "cl_tol": 0.038,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00587,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 6.42,
+      "alpha": null,
+      "cl": 0.259,
+      "cl_tol": 0.045,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00579,
+      "objective": null
+     },
+     {
+      "name": "v4",
+      "re": null,
+      "speed_mps": 8.26,
+      "alpha": null,
+      "cl": 0.156,
+      "cl_tol": 0.021,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00672,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.1,
+    "cm_min": -0.092,
+    "thickness": {
+     "min": 0.067,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": {
+     "depth_m": 0.81,
+     "margin": 0.1,
+     "rho_kg_m3": 1000.0,
+     "p_atm_pa": 101325.0,
+     "p_v_pa": 2339.0
+    },
+    "ncrit": 4.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.090405,
+    0.165377,
+    0.086878,
+    0.258983,
+    0.021875,
+    0.268853,
+    0.168127,
+    0.204618,
+    -0.076833,
+    -0.098552,
+    -0.02038,
+    -0.028883,
+    -0.070535,
+    0.02035,
+    0.027222,
+    0.061857,
+    0.132554,
+    0.000589
+   ],
+   "source": "avx",
+   "shape": "search",
+   "gap_to_published": 0.0032
+  },
+  {
+   "id": "dev_water_011",
+   "split": "water",
+   "goal": {
+    "medium": "water",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 5.65,
+      "alpha": null,
+      "cl": 0.72,
+      "cl_tol": 0.028,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.007,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 11.13,
+      "alpha": null,
+      "cl": 0.186,
+      "cl_tol": 0.036,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00752,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.139,
+    "cm_min": -0.084,
+    "thickness": {
+     "min": 0.12,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0056,
+    "cavitation": {
+     "depth_m": 0.58,
+     "margin": 0.1,
+     "rho_kg_m3": 1000.0,
+     "p_atm_pa": 101325.0,
+     "p_v_pa": 2339.0
+    },
+    "ncrit": 4.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.055681,
+    0.271508,
+    0.168865,
+    0.32979,
+    0.298237,
+    0.282354,
+    0.015636,
+    0.295164,
+    -0.158715,
+    -0.270844,
+    0.203186,
+    -0.388496,
+    0.249373,
+    -0.222853,
+    0.002639,
+    -0.032959,
+    0.423288,
+    0.00595
+   ],
+   "source": "goe322",
+   "shape": "search",
+   "gap_to_published": 0.00658
+  },
+  {
+   "id": "dev_water_012",
+   "split": "water",
+   "goal": {
+    "medium": "water",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 4.62,
+      "alpha": null,
+      "cl": 0.915,
+      "cl_tol": 0.043,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01329,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 7.39,
+      "alpha": null,
+      "cl": 0.357,
+      "cl_tol": 0.045,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00912,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 8.02,
+      "alpha": null,
+      "cl": 0.304,
+      "cl_tol": 0.031,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00862,
+      "objective": null
+     },
+     {
+      "name": "v4",
+      "re": null,
+      "speed_mps": 9.05,
+      "alpha": null,
+      "cl": 0.238,
+      "cl_tol": 0.031,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00938,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.11,
+    "cm_min": -0.087,
+    "thickness": {
+     "min": 0.072,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": {
+     "depth_m": 0.61,
+     "margin": 0.1,
+     "rho_kg_m3": 1000.0,
+     "p_atm_pa": 101325.0,
+     "p_v_pa": 2339.0
+    },
+    "ncrit": 4.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.123337,
+    0.109678,
+    0.255637,
+    0.06244,
+    0.305197,
+    0.147755,
+    0.230861,
+    0.166336,
+    -0.105865,
+    -0.156183,
+    0.107042,
+    -0.163364,
+    0.101463,
+    -0.142107,
+    0.051593,
+    -0.019599,
+    0.314929,
+    0.002286
+   ],
+   "source": "mid321b",
+   "shape": "bump",
+   "gap_to_published": 0.00392
+  },
+  {
+   "id": "dev_water_013",
+   "split": "water",
+   "goal": {
+    "medium": "water",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 4.14,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.634,
+      "cl_max": null,
+      "cd_max": 0.00616,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 5.01,
+      "alpha": null,
+      "cl": 0.434,
+      "cl_tol": 0.047,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.0052,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 8.36,
+      "alpha": null,
+      "cl": 0.156,
+      "cl_tol": 0.033,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00558,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.205,
+    "cm_min": -0.039,
+    "thickness": {
+     "min": 0.102,
+     "max": 0.114,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": {
+     "depth_m": 0.86,
+     "margin": 0.1,
+     "rho_kg_m3": 1000.0,
+     "p_atm_pa": 101325.0,
+     "p_v_pa": 2339.0
+    },
+    "ncrit": 4.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.090094,
+    0.154702,
+    0.211849,
+    0.191489,
+    0.256892,
+    0.303891,
+    -0.129667,
+    0.178523,
+    -0.080854,
+    -0.164812,
+    0.057989,
+    -0.242792,
+    0.062012,
+    -0.126955,
+    -0.087105,
+    -0.022107,
+    0.180113,
+    0.0
+   ],
+   "source": "hq1010",
+   "shape": "search",
+   "gap_to_published": 0.00913
+  },
+  {
+   "id": "dev_water_014",
+   "split": "water",
+   "goal": {
+    "medium": "water",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 5.58,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.711,
+      "cl_max": null,
+      "cd_max": 0.00528,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 9.32,
+      "alpha": null,
+      "cl": 0.254,
+      "cl_tol": 0.039,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00627,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.212,
+    "cm_min": -0.09,
+    "thickness": {
+     "min": 0.078,
+     "max": 0.09,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": {
+     "depth_m": 1.0,
+     "margin": 0.1,
+     "rho_kg_m3": 1000.0,
+     "p_atm_pa": 101325.0,
+     "p_v_pa": 2339.0
+    },
+    "ncrit": 4.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.082867,
+    0.123752,
+    0.230381,
+    0.169751,
+    0.29563,
+    0.276283,
+    -0.007334,
+    0.179444,
+    -0.086445,
+    -0.136614,
+    0.085703,
+    -0.124996,
+    0.133646,
+    -0.087729,
+    0.065022,
+    0.033352,
+    0.231748,
+    0.000871
+   ],
+   "source": "mid32_F3J_F5J",
+   "shape": "search",
+   "gap_to_published": 0.00716
+  },
+  {
+   "id": "dev_water_015",
+   "split": "water",
+   "goal": {
+    "medium": "water",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 4.65,
+      "alpha": null,
+      "cl": 0.916,
+      "cl_tol": 0.026,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01444,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 6.34,
+      "alpha": null,
+      "cl": 0.494,
+      "cl_tol": 0.038,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00988,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 8.09,
+      "alpha": null,
+      "cl": 0.304,
+      "cl_tol": 0.035,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00881,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.187,
+    "cm_min": -0.082,
+    "thickness": {
+     "min": 0.044,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": {
+     "depth_m": 0.75,
+     "margin": 0.1,
+     "rho_kg_m3": 1000.0,
+     "p_atm_pa": 101325.0,
+     "p_v_pa": 2339.0
+    },
+    "ncrit": 4.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.118261,
+    0.132422,
+    0.109001,
+    0.158937,
+    0.106875,
+    0.127452,
+    0.160028,
+    0.092706,
+    -0.089414,
+    -0.114229,
+    0.071502,
+    -0.128419,
+    0.097677,
+    -0.00035,
+    -0.040289,
+    0.049675,
+    0.105721,
+    0.000841
+   ],
+   "source": "ag17",
+   "shape": "bump",
+   "gap_to_published": 0.00361
+  },
+  {
+   "id": "dev_water_016",
+   "split": "water",
+   "goal": {
+    "medium": "water",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 4.16,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.963,
+      "cl_max": null,
+      "cd_max": 0.01154,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 6.82,
+      "alpha": null,
+      "cl": 0.359,
+      "cl_tol": 0.038,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00536,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 7.09,
+      "alpha": null,
+      "cl": 0.332,
+      "cl_tol": 0.025,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00536,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.172,
+    "cm_min": null,
+    "thickness": {
+     "min": 0.079,
+     "max": 0.087,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": {
+     "depth_m": 0.83,
+     "margin": 0.1,
+     "rho_kg_m3": 1000.0,
+     "p_atm_pa": 101325.0,
+     "p_v_pa": 2339.0
+    },
+    "ncrit": 4.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.123071,
+    0.117684,
+    0.227592,
+    0.164795,
+    0.164958,
+    0.213852,
+    -0.066422,
+    0.20796,
+    -0.081628,
+    -0.148493,
+    0.114531,
+    -0.202487,
+    0.105137,
+    -0.116131,
+    -0.044724,
+    -0.024207,
+    0.3121,
+    0.000339
+   ],
+   "source": "ag53",
+   "shape": "search",
+   "gap_to_published": 0.0065
+  },
+  {
+   "id": "dev_water_017",
+   "split": "water",
+   "goal": {
+    "medium": "water",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 4.33,
+      "alpha": null,
+      "cl": 0.701,
+      "cl_tol": 0.047,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00635,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 5.55,
+      "alpha": null,
+      "cl": 0.426,
+      "cl_tol": 0.044,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00545,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 9.74,
+      "alpha": null,
+      "cl": 0.139,
+      "cl_tol": 0.043,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00652,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.218,
+    "cm_min": -0.102,
+    "thickness": {
+     "min": 0.104,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": {
+     "depth_m": 0.35,
+     "margin": 0.1,
+     "rho_kg_m3": 1000.0,
+     "p_atm_pa": 101325.0,
+     "p_v_pa": 2339.0
+    },
+    "ncrit": 4.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.066919,
+    0.013906,
+    0.372672,
+    0.03355,
+    0.42909,
+    0.127975,
+    0.408628,
+    0.231998,
+    -0.164433,
+    -0.224683,
+    0.021088,
+    -0.15232,
+    0.014698,
+    -0.137565,
+    0.00041,
+    -0.114936,
+    0.504635,
+    0.00224
+   ],
+   "source": "c5b",
+   "shape": "search",
+   "gap_to_published": 0.00918
+  },
+  {
+   "id": "dev_water_018",
+   "split": "water",
+   "goal": {
+    "medium": "water",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 3.71,
+      "alpha": null,
+      "cl": 0.842,
+      "cl_tol": 0.045,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01929,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 6.29,
+      "alpha": null,
+      "cl": 0.293,
+      "cl_tol": 0.044,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.0078,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.193,
+    "cm_min": -0.002,
+    "thickness": {
+     "min": 0.04,
+     "max": 0.079,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": {
+     "depth_m": 0.55,
+     "margin": 0.1,
+     "rho_kg_m3": 1000.0,
+     "p_atm_pa": 101325.0,
+     "p_v_pa": 2339.0
+    },
+    "ncrit": 4.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.066702,
+    0.187777,
+    0.051013,
+    0.161529,
+    -0.006913,
+    0.096291,
+    -0.008422,
+    0.068376,
+    -0.083176,
+    -0.001493,
+    -0.062213,
+    -0.018732,
+    -0.135976,
+    -0.133006,
+    -0.029135,
+    -0.071406,
+    0.161341,
+    0.000167
+   ],
+   "source": "fx66h60",
+   "shape": "bump",
+   "gap_to_published": 0.00747
+  },
+  {
+   "id": "dev_water_019",
+   "split": "water",
+   "goal": {
+    "medium": "water",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 4.43,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.852,
+      "cl_max": null,
+      "cd_max": 0.01381,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 7.17,
+      "alpha": null,
+      "cl": 0.326,
+      "cl_tol": 0.028,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00586,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 9.4,
+      "alpha": null,
+      "cl": 0.189,
+      "cl_tol": 0.028,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00595,
+      "objective": null
+     },
+     {
+      "name": "v4",
+      "re": null,
+      "speed_mps": 9.41,
+      "alpha": null,
+      "cl": 0.189,
+      "cl_tol": 0.043,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00593,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.098,
+    "cm_min": -0.081,
+    "thickness": {
+     "min": 0.068,
+     "max": 0.079,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": {
+     "depth_m": 0.51,
+     "margin": 0.1,
+     "rho_kg_m3": 1000.0,
+     "p_atm_pa": 101325.0,
+     "p_v_pa": 2339.0
+    },
+    "ncrit": 4.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.111883,
+    0.152545,
+    0.09671,
+    0.198264,
+    0.121687,
+    0.16034,
+    0.252936,
+    0.099308,
+    -0.075118,
+    -0.095577,
+    -0.004531,
+    -0.092175,
+    0.01857,
+    -0.053549,
+    0.111378,
+    0.030045,
+    0.108393,
+    0.000892
+   ],
+   "source": "ag26",
+   "shape": "search",
+   "gap_to_published": 0.00522
+  },
+  {
+   "id": "dev_water_020",
+   "split": "water",
+   "goal": {
+    "medium": "water",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 4.04,
+      "alpha": null,
+      "cl": 0.519,
+      "cl_tol": 0.049,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00693,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 7.1,
+      "alpha": null,
+      "cl": 0.168,
+      "cl_tol": 0.025,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00519,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 9.33,
+      "alpha": null,
+      "cl": 0.097,
+      "cl_tol": 0.042,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00491,
+      "objective": null
+     },
+     {
+      "name": "v4",
+      "re": null,
+      "speed_mps": 9.37,
+      "alpha": null,
+      "cl": 0.097,
+      "cl_tol": 0.038,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00491,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.137,
+    "cm_min": -0.086,
+    "thickness": {
+     "min": 0.09,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": {
+     "depth_m": 0.33,
+     "margin": 0.1,
+     "rho_kg_m3": 1000.0,
+     "p_atm_pa": 101325.0,
+     "p_v_pa": 2339.0
+    },
+    "ncrit": 4.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.114666,
+    0.239432,
+    0.021707,
+    0.285567,
+    0.121799,
+    0.183219,
+    0.339602,
+    0.096937,
+    -0.051548,
+    -0.007451,
+    -0.212152,
+    0.039495,
+    -0.213817,
+    -0.08151,
+    0.161374,
+    -0.006603,
+    -0.212617,
+    0.0
+   ],
+   "source": "hq2090sm",
+   "shape": "search",
+   "gap_to_published": 0.00822
+  },
+  {
+   "id": "dev_water_021",
+   "split": "water",
+   "goal": {
+    "medium": "water",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 4.86,
+      "alpha": null,
+      "cl": 0.83,
+      "cl_tol": 0.047,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01803,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 7.07,
+      "alpha": null,
+      "cl": 0.393,
+      "cl_tol": 0.044,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00736,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 8.91,
+      "alpha": null,
+      "cl": 0.247,
+      "cl_tol": 0.033,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00735,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.137,
+    "cm_min": -0.016,
+    "thickness": {
+     "min": 0.083,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": {
+     "depth_m": 0.41,
+     "margin": 0.1,
+     "rho_kg_m3": 1000.0,
+     "p_atm_pa": 101325.0,
+     "p_v_pa": 2339.0
+    },
+    "ncrit": 4.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.083763,
+    0.238077,
+    0.119783,
+    0.24742,
+    0.04521,
+    0.12112,
+    0.157791,
+    0.056853,
+    -0.114384,
+    -0.13167,
+    0.00479,
+    -0.17207,
+    -0.008992,
+    -0.103522,
+    -0.141361,
+    -0.060754,
+    0.092954,
+    0.0
+   ],
+   "source": "eh2010",
+   "shape": "bump",
+   "gap_to_published": 0.00588
+  },
+  {
+   "id": "dev_water_022",
+   "split": "water",
+   "goal": {
+    "medium": "water",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 5.41,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.677,
+      "cl_max": null,
+      "cd_max": 0.00851,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 8.99,
+      "alpha": null,
+      "cl": 0.245,
+      "cl_tol": 0.044,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.0064,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 10.71,
+      "alpha": null,
+      "cl": 0.172,
+      "cl_tol": 0.047,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00661,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.095,
+    "cm_min": -0.097,
+    "thickness": {
+     "min": 0.047,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": {
+     "depth_m": 0.35,
+     "margin": 0.1,
+     "rho_kg_m3": 1000.0,
+     "p_atm_pa": 101325.0,
+     "p_v_pa": 2339.0
+    },
+    "ncrit": 4.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.076743,
+    0.138242,
+    0.116879,
+    0.185475,
+    0.152662,
+    0.093524,
+    0.309902,
+    0.062677,
+    -0.074696,
+    -0.070364,
+    0.04118,
+    0.031809,
+    0.043065,
+    0.027045,
+    0.051504,
+    0.098073,
+    0.120724,
+    0.003829
+   ],
+   "source": "mid53c",
+   "shape": "search",
+   "gap_to_published": 0.00642
+  },
+  {
+   "id": "dev_water_023",
+   "split": "water",
+   "goal": {
+    "medium": "water",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 4.03,
+      "alpha": null,
+      "cl": 0.657,
+      "cl_tol": 0.038,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00827,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 8.07,
+      "alpha": null,
+      "cl": 0.164,
+      "cl_tol": 0.03,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00584,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 9.21,
+      "alpha": null,
+      "cl": 0.126,
+      "cl_tol": 0.048,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00571,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.136,
+    "cm_min": null,
+    "thickness": {
+     "min": 0.142,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": {
+     "depth_m": 0.57,
+     "margin": 0.1,
+     "rho_kg_m3": 1000.0,
+     "p_atm_pa": 101325.0,
+     "p_v_pa": 2339.0
+    },
+    "ncrit": 4.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.092938,
+    0.055453,
+    0.415493,
+    -0.04633,
+    0.645426,
+    -0.013012,
+    0.216723,
+    0.237069,
+    -0.151272,
+    -0.283509,
+    -0.008935,
+    -0.164464,
+    -0.29765,
+    0.037679,
+    -0.403186,
+    0.049234,
+    0.451708,
+    0.0
+   ],
+   "source": "nlf0115",
+   "shape": "search",
+   "gap_to_published": 0.00864
+  },
+  {
+   "id": "dev_water_024",
+   "split": "water",
+   "goal": {
+    "medium": "water",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 5.38,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.754,
+      "cl_max": null,
+      "cd_max": 0.01149,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 7.19,
+      "alpha": null,
+      "cl": 0.421,
+      "cl_tol": 0.03,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00831,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.194,
+    "cm_min": -0.009,
+    "thickness": {
+     "min": 0.136,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": {
+     "depth_m": 0.93,
+     "margin": 0.1,
+     "rho_kg_m3": 1000.0,
+     "p_atm_pa": 101325.0,
+     "p_v_pa": 2339.0
+    },
+    "ncrit": 4.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.179838,
+    0.296612,
+    0.213518,
+    0.390767,
+    0.217459,
+    0.210919,
+    0.068915,
+    -0.020895,
+    -0.187671,
+    -0.204854,
+    0.0052,
+    -0.215068,
+    -0.02325,
+    -0.150622,
+    -0.123813,
+    -0.097991,
+    0.321242,
+    0.001885
+   ],
+   "source": "hg40",
+   "shape": "bump",
+   "gap_to_published": 0.00812
+  },
+  {
+   "id": "dev_water_025",
+   "split": "water",
+   "goal": {
+    "medium": "water",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 3.74,
+      "alpha": null,
+      "cl": 0.735,
+      "cl_tol": 0.05,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01115,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 5.34,
+      "alpha": null,
+      "cl": 0.36,
+      "cl_tol": 0.037,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00634,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 5.7,
+      "alpha": null,
+      "cl": 0.316,
+      "cl_tol": 0.025,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00607,
+      "objective": null
+     },
+     {
+      "name": "v4",
+      "re": null,
+      "speed_mps": 8.43,
+      "alpha": null,
+      "cl": 0.144,
+      "cl_tol": 0.03,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00529,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.102,
+    "cm_min": -0.041,
+    "thickness": {
+     "min": 0.093,
+     "max": 0.103,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": {
+     "depth_m": 0.32,
+     "margin": 0.1,
+     "rho_kg_m3": 1000.0,
+     "p_atm_pa": 101325.0,
+     "p_v_pa": 2339.0
+    },
+    "ncrit": 4.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.104449,
+    0.1226,
+    0.191624,
+    0.184605,
+    0.201344,
+    0.17878,
+    0.232439,
+    0.081977,
+    -0.072855,
+    -0.172123,
+    0.049419,
+    -0.21315,
+    0.063445,
+    -0.187874,
+    -0.054208,
+    -0.128674,
+    0.215602,
+    0.001062
+   ],
+   "source": "tasopt-t100",
+   "shape": "search",
+   "gap_to_published": 0.00547
+  },
+  {
+   "id": "dev_water_026",
+   "split": "water",
+   "goal": {
+    "medium": "water",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 5.39,
+      "alpha": null,
+      "cl": 0.953,
+      "cl_tol": 0.046,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00917,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 8.14,
+      "alpha": null,
+      "cl": 0.417,
+      "cl_tol": 0.039,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00605,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 9.18,
+      "alpha": null,
+      "cl": 0.328,
+      "cl_tol": 0.033,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00594,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.203,
+    "cm_min": 0.01,
+    "thickness": {
+     "min": 0.088,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0024,
+    "cavitation": {
+     "depth_m": 0.71,
+     "margin": 0.1,
+     "rho_kg_m3": 1000.0,
+     "p_atm_pa": 101325.0,
+     "p_v_pa": 2339.0
+    },
+    "ncrit": 4.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.158395,
+    0.241735,
+    0.200282,
+    0.141195,
+    0.100215,
+    0.095425,
+    -0.052514,
+    0.08544,
+    -0.089,
+    -0.063832,
+    -0.001918,
+    -0.195486,
+    0.070604,
+    -0.131933,
+    -0.117325,
+    -0.013822,
+    0.171722,
+    0.002551
+   ],
+   "source": "pmc19sm",
+   "shape": "search",
+   "gap_to_published": 0.01042
+  },
+  {
+   "id": "dev_water_027",
+   "split": "water",
+   "goal": {
+    "medium": "water",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 4.89,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.765,
+      "cl_max": null,
+      "cd_max": 0.01319,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 11.01,
+      "alpha": null,
+      "cl": 0.151,
+      "cl_tol": 0.022,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00784,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.187,
+    "cm_min": null,
+    "thickness": {
+     "min": 0.058,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": {
+     "depth_m": 0.6,
+     "margin": 0.1,
+     "rho_kg_m3": 1000.0,
+     "p_atm_pa": 101325.0,
+     "p_v_pa": 2339.0
+    },
+    "ncrit": 4.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.103681,
+    0.093971,
+    0.169071,
+    0.169065,
+    0.103987,
+    0.302028,
+    -0.073627,
+    0.30235,
+    -0.077481,
+    -0.07634,
+    -2.4e-05,
+    -0.087034,
+    0.076849,
+    -0.190949,
+    0.12445,
+    -0.072623,
+    0.052445,
+    4.7e-05
+   ],
+   "source": "raf26",
+   "shape": "bump",
+   "gap_to_published": 0.00543
+  },
+  {
+   "id": "dev_water_028",
+   "split": "water",
+   "goal": {
+    "medium": "water",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 5.19,
+      "alpha": null,
+      "cl": 0.817,
+      "cl_tol": 0.036,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01043,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 6.35,
+      "alpha": null,
+      "cl": 0.547,
+      "cl_tol": 0.022,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00858,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 7.28,
+      "alpha": null,
+      "cl": 0.416,
+      "cl_tol": 0.04,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00783,
+      "objective": null
+     },
+     {
+      "name": "v4",
+      "re": null,
+      "speed_mps": 12.09,
+      "alpha": null,
+      "cl": 0.151,
+      "cl_tol": 0.023,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00659,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.095,
+    "cm_min": null,
+    "thickness": {
+     "min": 0.15,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": {
+     "depth_m": 0.59,
+     "margin": 0.1,
+     "rho_kg_m3": 1000.0,
+     "p_atm_pa": 101325.0,
+     "p_v_pa": 2339.0
+    },
+    "ncrit": 4.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.156168,
+    0.274156,
+    0.242256,
+    0.299322,
+    0.17106,
+    0.131015,
+    0.179618,
+    0.09193,
+    -0.096403,
+    -0.231177,
+    -0.07185,
+    -0.237566,
+    -0.117357,
+    -0.18405,
+    -0.197791,
+    -0.088023,
+    0.098879,
+    0.0
+   ],
+   "source": "e479",
+   "shape": "search",
+   "gap_to_published": 0.00865
+  },
+  {
+   "id": "dev_water_029",
+   "split": "water",
+   "goal": {
+    "medium": "water",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 5.02,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 0.564,
+      "cl_max": null,
+      "cd_max": 0.00658,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 8.25,
+      "alpha": null,
+      "cl": 0.209,
+      "cl_tol": 0.024,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00473,
+      "objective": null
+     },
+     {
+      "name": "v3",
+      "re": null,
+      "speed_mps": 10.51,
+      "alpha": null,
+      "cl": 0.129,
+      "cl_tol": 0.034,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00446,
+      "objective": null
+     },
+     {
+      "name": "v4",
+      "re": null,
+      "speed_mps": 11.16,
+      "alpha": null,
+      "cl": 0.114,
+      "cl_tol": 0.042,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00448,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.201,
+    "cm_min": null,
+    "thickness": {
+     "min": 0.139,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": {
+     "depth_m": 0.48,
+     "margin": 0.1,
+     "rho_kg_m3": 1000.0,
+     "p_atm_pa": 101325.0,
+     "p_v_pa": 2339.0
+    },
+    "ncrit": 4.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": [
+    0.144002,
+    0.35039,
+    0.016536,
+    0.406869,
+    0.140876,
+    0.309779,
+    0.416459,
+    0.20352,
+    -0.065816,
+    -0.008341,
+    -0.31733,
+    0.020563,
+    -0.35018,
+    -0.138578,
+    0.326884,
+    -0.009472,
+    -0.321758,
+    0.0
+   ],
+   "source": "hq3514",
+   "shape": "search",
+   "gap_to_published": 0.00811
+  },
+  {
+   "id": "dev_impossible_000",
+   "split": "impossible",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 22.93,
+      "alpha": null,
+      "cl": 0.912,
+      "cl_tol": 0.03,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.01263,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 47.99,
+      "alpha": null,
+      "cl": 0.208,
+      "cl_tol": 0.03,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00116,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.187,
+    "cm_min": null,
+    "thickness": {
+     "min": 0.129,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": null,
+   "source": null,
+   "shape": null,
+   "bound": "drag cap below half the laminar flat-plate friction 2*1.328/sqrt(Re) at the last point"
+  },
+  {
+   "id": "dev_impossible_001",
+   "split": "impossible",
+   "goal": {
+    "medium": "water",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 11.54,
+      "alpha": null,
+      "cl": 0.4,
+      "cl_tol": 0.04,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.015,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 28.84,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 1.47,
+      "cl_max": null,
+      "cd_max": 0.05,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.094,
+    "cm_min": null,
+    "thickness": {
+     "min": 0.1,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": {
+     "depth_m": 0.45,
+     "margin": 0.1,
+     "rho_kg_m3": 1000.0,
+     "p_atm_pa": 101325.0,
+     "p_v_pa": 2339.0
+    },
+    "ncrit": 4.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": null,
+   "source": null,
+   "shape": null,
+   "bound": "lift above 1 + allowed suction (lower side Cp <= 1, upper side Cp >= -0.9 sigma) at the last point"
+  },
+  {
+   "id": "dev_impossible_002",
+   "split": "impossible",
+   "goal": {
+    "medium": "water",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 5.97,
+      "alpha": null,
+      "cl": 0.712,
+      "cl_tol": 0.03,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00672,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 12.82,
+      "alpha": null,
+      "cl": 0.154,
+      "cl_tol": 0.03,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00069,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.19,
+    "cm_min": null,
+    "thickness": {
+     "min": 0.132,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 4.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": null,
+   "source": null,
+   "shape": null,
+   "bound": "drag cap below half the laminar flat-plate friction 2*1.328/sqrt(Re) at the last point"
+  },
+  {
+   "id": "dev_impossible_003",
+   "split": "impossible",
+   "goal": {
+    "medium": "water",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 8.46,
+      "alpha": null,
+      "cl": 0.4,
+      "cl_tol": 0.04,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.015,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 21.15,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 1.854,
+      "cl_max": null,
+      "cd_max": 0.05,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.14,
+    "cm_min": null,
+    "thickness": {
+     "min": 0.1,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": {
+     "depth_m": 0.49,
+     "margin": 0.1,
+     "rho_kg_m3": 1000.0,
+     "p_atm_pa": 101325.0,
+     "p_v_pa": 2339.0
+    },
+    "ncrit": 4.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": null,
+   "source": null,
+   "shape": null,
+   "bound": "lift above 1 + allowed suction (lower side Cp <= 1, upper side Cp >= -0.9 sigma) at the last point"
+  },
+  {
+   "id": "dev_impossible_004",
+   "split": "impossible",
+   "goal": {
+    "medium": "air",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 8.74,
+      "alpha": null,
+      "cl": 0.639,
+      "cl_tol": 0.03,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.02498,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 11.43,
+      "alpha": null,
+      "cl": 0.374,
+      "cl_tol": 0.03,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.00215,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.252,
+    "cm_min": null,
+    "thickness": {
+     "min": 0.092,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": null,
+    "ncrit": 9.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": null,
+   "source": null,
+   "shape": null,
+   "bound": "drag cap below half the laminar flat-plate friction 2*1.328/sqrt(Re) at the last point"
+  },
+  {
+   "id": "dev_impossible_005",
+   "split": "impossible",
+   "goal": {
+    "medium": "water",
+    "points": [
+     {
+      "name": "v1",
+      "re": null,
+      "speed_mps": 9.52,
+      "alpha": null,
+      "cl": 0.4,
+      "cl_tol": 0.04,
+      "cl_min": null,
+      "cl_max": null,
+      "cd_max": 0.015,
+      "objective": null
+     },
+     {
+      "name": "v2",
+      "re": null,
+      "speed_mps": 23.8,
+      "alpha": null,
+      "cl": null,
+      "cl_tol": 0.03,
+      "cl_min": 1.606,
+      "cl_max": null,
+      "cd_max": 0.05,
+      "objective": null
+     }
+    ],
+    "chord_m": 0.17,
+    "cm_min": null,
+    "thickness": {
+     "min": 0.1,
+     "max": null,
+     "at_x": null
+    },
+    "te_thickness_min": 0.0,
+    "cavitation": {
+     "depth_m": 0.87,
+     "margin": 0.1,
+     "rho_kg_m3": 1000.0,
+     "p_atm_pa": 101325.0,
+     "p_v_pa": 2339.0
+    },
+    "ncrit": 4.0,
+    "nu_m2_s": null,
+    "n_options": 5
+   },
+   "witness_cst": null,
+   "source": null,
+   "shape": null,
+   "bound": "lift above 1 + allowed suction (lower side Cp <= 1, upper side Cp >= -0.9 sigma) at the last point"
+  }
+ ]
+}

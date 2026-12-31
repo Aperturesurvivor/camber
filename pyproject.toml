@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "camber-foil"
+version = "1.0.0"
+description = "Airfoil and hydrofoil sections from performance goals, checked in NeuralFoil"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+requires-python = ">=3.11"
+# Exact pins: NeuralFoil is the checker and AeroSandbox holds the published sections. Other versions change the results.
+dependencies = ["numpy>=1.26", "aerosandbox==4.2.9", "neuralfoil==0.3.2"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+camber = "camber.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
