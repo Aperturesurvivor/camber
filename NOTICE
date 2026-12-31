@@ -6,3 +6,5 @@ Most of them come from the UIUC Airfoil Coordinates Database (Michael Selig and 
 https://m-selig.ae.illinois.edu/ads/coord_database.html). This package holds no copy of those files.
 The benchmark results hold shape numbers that Camber fitted to some of those sections.
 Sections are checked with NeuralFoil (Peter Sharpe, MIT License).
+The browser demo (demo/web) packs NeuralFoil's code and "large" network with its license, and a table of shape numbers and
+polars that Camber computed from the published sections. It holds no coordinate files.

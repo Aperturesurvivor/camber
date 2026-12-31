@@ -50,7 +50,8 @@ print(d.passed, d.start, d.changed)
 print(d.dat())
 ```
 
-There is also a web page: `pip install . gradio==5.50.0 matplotlib && python demo/app.py`.
+There is also a web page: [josiahwilson.me/camber](https://josiahwilson.me/camber/). It runs this package in your browser, and it stops a search after 1,000 checks.
+`demo/web/` holds the code that packs it. With that limit, the browser gave the same answer as native Python on all 400 benchmark goals (`demo/web/check.mjs`).
 
 ## How it works
 
